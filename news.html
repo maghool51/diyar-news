@@ -37,17 +37,17 @@ body{font-family:tahoma;background:#f0f2f5;padding:10px}
 </div>
 
 <div style="font-size:13px;margin-top:8px;opacity:.95">
-آخرین بروزرسانی: ۱۴۰۵/۱۰/۱۰, ۰:۳۵:۱۹
+آخرین بروزرسانی: ۱۴۰۵/۱۰/۱۰, ۷:۴۳:۵۳
 </div>
 
 <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:12px">
 
 <span class="count-badge">
-📰 74 خبر
+📰 75 خبر
 </span>
 
 <span class="count-badge">
-🗂 8 دسته
+🗂 7 دسته
 </span>
 
 <span class="count-badge">
@@ -59,556 +59,560 @@ body{font-family:tahoma;background:#f0f2f5;padding:10px}
 
 <div class="category-tabs">
   <button class="category-tab active" onclick="filterCategory('all')">📋 همه</button>
-  <button class="category-tab" onclick="filterCategory('بین‌الملل')">🌍 بین‌الملل</button><button class="category-tab" onclick="filterCategory('متفرقه')">📌 متفرقه</button><button class="category-tab" onclick="filterCategory('سیاسی')">🏛 سیاسی</button><button class="category-tab" onclick="filterCategory('اقتصادی')">💰 اقتصادی</button><button class="category-tab" onclick="filterCategory('علمی و فناوری')">🔬 علمی و فناوری</button><button class="category-tab" onclick="filterCategory('اجتماعی')">👥 اجتماعی</button><button class="category-tab" onclick="filterCategory('فرهنگی و هنری')">🎭 فرهنگی و هنری</button><button class="category-tab" onclick="filterCategory('ورزشی')">⚽ ورزشی</button>
+  <button class="category-tab" onclick="filterCategory('متفرقه')">📌 متفرقه</button><button class="category-tab" onclick="filterCategory('بین‌الملل')">🌍 بین‌الملل</button><button class="category-tab" onclick="filterCategory('اقتصادی')">💰 اقتصادی</button><button class="category-tab" onclick="filterCategory('سیاسی')">🏛 سیاسی</button><button class="category-tab" onclick="filterCategory('فرهنگی و هنری')">🎭 فرهنگی و هنری</button><button class="category-tab" onclick="filterCategory('اجتماعی')">👥 اجتماعی</button><button class="category-tab" onclick="filterCategory('ورزشی')">⚽ ورزشی</button>
 </div>
 
 <div id="news-container">
-  <div class="category-section" data-category="بین‌الملل">
-    <div class="category-title">🌍 بین‌الملل <span style="font-size:13px;background:#fff;color:#b30000;padding:0 10px;border-radius:12px;margin-right:8px;">12</span></div>
-    <div class="card">
-      <div class="title"><a href="https://www.irna.ir/news/86364208/%D8%B4%D9%86%DB%8C%D8%AF%D9%87-%D8%B4%D8%AF%D9%86-%D8%B5%D8%AF%D8%A7%DB%8C-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D8%AF%D8%B1-%D9%BE%D8%A7%DB%8C%D8%AA%D8%AE%D8%AA-%D8%B9%D8%B1%D8%A8%D8%B3%D8%AA%D8%A7%D9%86" target="_blank">شنیده شدن صدای انفجار در پایتخت عربستان</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 ایرنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۰:۳۲:۰۳</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.irna.ir/news/86364209/%D8%B9%D8%B1%D8%A8%D8%B3%D8%AA%D8%A7%D9%86-%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D8%B9%D9%85%D9%88%D9%85%DB%8C-%D8%AE%D8%A7%D9%86%D9%87-%D9%87%D8%A7-%D9%88-%DB%8C%DA%A9-%D8%AC%D8%A7%DB%8C%DA%AF%D8%A7%D9%87-%D8%B3%D9%88%D8%AE%D8%AA-%D8%AF%D8%B1-%D8%AA%D8%B9%D8%B2-%D9%88-%D8%B9%D9%85%D8%B1%D8%A7%D9%86" target="_blank">عربستان بازارهای عمومی، خانه‌ها و یک جایگاه سوخت در تعز و عمران در یمن را هدف قرار داد</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 ایرنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۰:۰۸:۲۶</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.irna.ir/news/86364206/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D9%86%DB%8C%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D9%85%D8%B3%D9%84%D8%AD-%DB%8C%D9%85%D9%86-%D8%AF%D8%B1%D9%85%D9%88%D8%B1%D8%AF-%D8%AA%D8%AE%D9%84%DB%8C%D9%87-%D9%81%D9%88%D8%B1%DB%8C-%DB%8C%DA%A9-%D8%A8%D8%B1%D8%AC-%D8%AA%D8%AC%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%B1%DB%8C%D8%A7%D8%B6" target="_blank">هشدار نیروهای مسلح یمن درمورد تخلیه فوری یک برج تجاری در ریاض</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 ایرنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۳:۳۹:۰۳</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.mehrnews.com/news/7059390/%D9%87%D8%B4%D8%AF%D8%A7%D8%B1-%D8%A7%D8%B1%D8%AA%D8%B4-%DB%8C%D9%85%D9%86-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D8%AE%D9%84%DB%8C%D9%87-%D8%A8%D8%B1%D8%AC-%D8%AA%D8%AC%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%B1%DB%8C%D8%A7%D8%B6" target="_blank">هشدار ارتش یمن برای تخلیه برج تجاری در ریاض</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 مهر</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۳:۳۶:۰۹</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.irna.ir/news/86364205/%D8%B3%D9%81%DB%8C%D8%B1-%D8%AC%D9%85%D9%87%D9%88%D8%B1%DB%8C-%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A2%D9%84%D9%85%D8%A7%D9%86-%D8%A7%D8%AF%D8%B9%D8%A7%DB%8C-%D9%BE%DB%8C%D8%B1%D9%88%D8%B2%DB%8C-%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%D8%B8%D8%B1%D9%81-%DB%8C%DA%A9" target="_blank">سفیر ایران در آلمان: ادعای پیروزی ترامپ ظرف یک روز به اعتراف به ناکامی رسید</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 ایرنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۳:۱۸:۰۳</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.isna.ir/news/1405101005916/%DB%8C%D8%AD%DB%8C%DB%8C-%D8%B3%D8%B1%DB%8C%D8%B9-%D8%A8%D8%B1%D8%AC-%D8%AA%D8%AC%D8%A7%D8%B1%DB%8C-%D8%A7%D9%84%D9%85%D8%AC%D8%AF%D9%88%D9%84-%D8%AF%D8%B1-%D8%B1%DB%8C%D8%A7%D8%B6-%D9%87%D8%AF%D9%81-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%86%DB%8C%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D9%85%D8%B3%D9%84%D8%AD-%DB%8C%D9%85%D9%86" target="_blank">یحیی سریع: برج تجاری المجدول در ریاض هدف مشروع نیروهای مسلح یمن است</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 ایسنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۳:۱۶:۰۸</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.irna.ir/news/86364196/%D8%A7%DA%A9%D8%B3%DB%8C%D9%88%D8%B3-%D9%85%D8%AF%D8%B9%DB%8C-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D9%86%D8%B4%D8%B3%D8%AA-%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%D8%A8%D8%A7-%D8%AA%DB%8C%D9%85-%D8%A7%D9%85%D9%86%DB%8C%D8%AA-%D9%85%D9%84%DB%8C-%D8%AF%D8%B1%D9%85%D9%88%D8%B1%D8%AF-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86" target="_blank">آکسیوس مدعی برگزاری نشست ترامپ با تیم امنیت ملی درمورد ایران شد</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 ایرنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۲:۳۲:۲۹</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.irna.ir/news/86364194/%DA%A9%D8%AA%D8%A7%D8%A6%D8%A8-%D8%B3%DB%8C%D8%AF%D8%A7%D9%84%D8%B4%D9%87%D8%AF%D8%A7%D8%A1-%D8%B9%D8%B1%D8%A7%D9%82-%D8%A8%D8%B1-%D9%BE%D8%A7%DB%8C%D8%A8%D9%86%D8%AF%DB%8C-%D8%A8%D9%87-%D8%B3%D9%86%D8%AF-%D8%AD%D8%A7%DA%A9%D9%85%DB%8C%D8%AA-%D9%88-%D8%AA%D8%A8%D8%B9%DB%8C%D8%AA-%DA%A9%D8%A7%D9%85%D9%84-%D8%A7%D8%B2" target="_blank">کتائب سیدالشهداء عراق بر پایبندی به سند حاکمیت و تبعیت کامل از حشد الشعبی تاکید کرد</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 ایرنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۲:۲۴:۱۱</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2320980" target="_blank">گفت‌وگوی تلفنی عراقچی و سرپرست وزارت خارجه یمن</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 خبرآنلاین</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۲:۱۷:۱۳</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2320969" target="_blank">کابینه ترامپ از سرگیری حملات به ایران را بررسی می‌کند / جلسه مهم در مار آ لاگو</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 خبرآنلاین</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۱:۲۹:۲۲</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.imna.ir/news/1032430/%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-%D8%A8%DB%8C%D8%B4-%D8%A7%D8%B2-%DB%B1%DB%B0%DB%B0%DB%B0-%D9%88%D8%A7%D8%AD%D8%AF-%D8%AF%D8%B1-%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2-%D9%88-%D9%84%D8%B2%D9%88%D9%85-%D8%AC%D9%87%D8%A7%D9%86%DB%8C-%D8%B3%D8%A7%D8%B2%DB%8C-%D8%BA%D8%B0%D8%A7%D9%87%D8%A7%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%DB%8C" target="_blank">ظرفیت بیش از ۱۰۰۰ واحد در شیراز و لزوم جهانی‌سازی غذاهای ایرانی</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 ایمنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۰:۱۱:۳۴</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.imna.ir/news/1032427/%DA%AF%D9%81%D8%AA-%D9%88%DA%AF%D9%88%DB%8C-%D8%AA%D9%84%D9%81%D9%86%DB%8C-%D8%B9%D8%B1%D8%A7%D9%82%DA%86%DB%8C-%D9%88-%D8%B3%D8%B1%D9%BE%D8%B1%D8%B3%D8%AA-%D9%88%D8%B2%D8%A7%D8%B1%D8%AA-%D8%A7%D9%85%D9%88%D8%B1-%D8%AE%D8%A7%D8%B1%D8%AC%D9%87-%DB%8C%D9%85%D9%86" target="_blank">گفت‌وگوی تلفنی عراقچی و سرپرست وزارت امور خارجه یمن</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 ایمنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۱۹:۴۹:۱۱</span>
-      </div>
-    </div>
-  </div>
   <div class="category-section" data-category="متفرقه">
-    <div class="category-title">📌 متفرقه <span style="font-size:13px;background:#fff;color:#b30000;padding:0 10px;border-radius:12px;margin-right:8px;">28</span></div>
+    <div class="category-title">📌 متفرقه <span style="font-size:13px;background:#fff;color:#b30000;padding:0 10px;border-radius:12px;margin-right:8px;">31</span></div>
     <div class="card">
-      <div class="title"><a href="https://www.isna.ir/news/1405100905709/%D9%88%D9%82%D9%88%D8%B9-%D8%A8%D9%87%D9%85%D9%86-%D9%88-%DA%A9%D9%88%D9%84%D8%A7%DA%A9-%D8%AF%D8%B1-%D8%A7%D8%B1%D8%AA%D9%81%D8%A7%D8%B9%D8%A7%D8%AA-%DA%A9%D8%B4%D9%88%D8%B1-%DA%A9%D9%88%D9%87%D9%86%D9%88%D8%B1%D8%AF%DB%8C-%D8%AF%D8%B1-%D8%B1%D9%88%D8%B2%D9%87%D8%A7%DB%8C-%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87" target="_blank">وقوع بهمن و کولاک در ارتفاعات کشور/ کوهنوردی در روزهای پنجشنبه و جمعه ممنوع</a></div>
+      <div class="title"><a href="https://www.mehrnews.com/news/7059548/%D8%A8%D9%87%D8%B1%D9%87-%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B2-%DB%B7%DB%B6-%DA%A9%DB%8C%D9%84%D9%88%D9%85%D8%AA%D8%B1-%D8%A8%D8%B2%D8%B1%DA%AF%D8%B1%D8%A7%D9%87-%D8%AF%D8%B1-%D9%85%D8%AD%D9%88%D8%B1-%D8%B1%D8%A7%D9%87%D8%A8%D8%B1%D8%AF%DB%8C-%D8%B2%D8%A7%D9%87%D8%AF%D8%A7%D9%86-%D8%AE%D8%A7%D8%B4" target="_blank">بهره‌برداری از ۷۶ کیلومتر بزرگراه در محور راهبردی زاهدان-خاش طی ۲ سال</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 مهر</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۴۱:۵۷</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.mehrnews.com/news/7059551/%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C-%D9%85%D8%B3%D8%A7%D8%AC%D8%AF-%D8%A8%D9%87-%D9%85%D8%AD%D9%88%D8%B1-%D9%87%D9%85%DA%AF%D8%B1%D8%A7%DB%8C%DB%8C-%D9%88-%D9%85%D8%B4%D8%A7%D8%B1%DA%A9%D8%AA-%D9%85%D8%B1%D8%AF%D9%85-%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D8%B4%D9%88%D9%86%D8%AF" target="_blank">اسلامی: مساجد به محور همگرایی و مشارکت مردم تبدیل شوند</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 مهر</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۴۱:۴۸</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.isna.ir/news/1405101006062/%D8%AA%D8%B5%D9%88%DB%8C%D8%A8-%DB%B1%DB%B6%DB%B5-%D9%85%DB%8C%D9%84%DB%8C%D8%A7%D8%B1%D8%AF-%D8%AA%D9%88%D9%85%D8%A7%D9%86-%D8%AA%D8%B3%D9%87%DB%8C%D9%84%D8%A7%D8%AA-%DA%A9%D9%85-%D8%A8%D9%87%D8%B1%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D8%AF%D9%87%DB%8C%D8%A7%D8%B1%DB%8C-%D9%87%D8%A7%DB%8C" target="_blank">تصویب ۱۶۵ میلیارد تومان تسهیلات کم‌بهره برای توسعه دهیاری‌های قزوین</a></div>
       <div class="meta">
         <span class="source">🇮🇷 ایسنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۰:۳۱:۰۰</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۴۰:۴۳</span>
       </div>
     </div>
     <div class="card">
-      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2319840" target="_blank">مشاغل خانگی به زبان ساده؛ از انتخاب ایده تا فروش</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 خبرآنلاین</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۰:۱۹:۱۱</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.mehrnews.com/news/7059386/%DA%AF%D8%B1%D8%AF%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D8%B3%DB%8C%D8%AF%D8%A7%D9%84%D8%B4%D9%87%D8%AF%D8%A7-%D8%A8%D9%87-%D8%AA%D8%A8%D8%B9%DB%8C%D8%AA-%D8%A7%D8%B2-%D8%A7%D9%84%D8%AD%D8%B4%D8%AF-%D8%A7%D9%84%D8%B4%D8%B9%D8%A8%DB%8C-%D9%85%D8%AA%D8%B9%D9%87%D8%AF-%D9%87%D8%B3%D8%AA%DB%8C%D9%85" target="_blank">گردان‌های سیدالشهدا: به تبعیت از الحشد الشعبی متعهد هستیم</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 مهر</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۰:۰۸:۰۸</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2320932" target="_blank">آزمون جامع دکتری حذف نشده بلکه در ۴ نسخه متنوع طراحی شده است</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 خبرآنلاین</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۳:۳۰:۰۰</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.mehrnews.com/photo/7059387/%D8%B1%D8%A7%D9%87%D9%BE%DB%8C%D9%85%D8%A7%DB%8C%DB%8C-%D8%A8%D8%B3%DB%8C%D8%AC%DB%8C%D8%A7%D9%86-%D8%AA%DB%8C%D9%BE-%D8%B4%D9%87%DB%8C%D8%AF-%D8%B4%D8%A7%D8%AF%D9%85%D8%A7%D9%86%DB%8C-%D9%87%D9%85%D8%AF%D8%A7%D9%86" target="_blank">راهپیمایی بسیجیان تیپ شهید شادمانی همدان</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 مهر</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۳:۱۷:۵۶</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.mehrnews.com/news/7059385/%D8%AD%D9%84-%DB%B8%DB%B0-%D8%AF%D8%B1%D8%B5%D8%AF-%D9%85%D8%B4%DA%A9%D9%84%D8%A7%D8%AA-%D8%A8%D8%B1%D8%AF%D8%B3%DA%A9%D9%86-%D8%A8%D8%A7-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D8%B1%D9%88%DB%8C%DA%A9%D8%B1%D8%AF-%D9%85%D8%AD%D9%84%D9%87-%D9%85%D8%AD%D9%88%D8%B1%DB%8C-%D8%A7%D9%85%DA%A9%D8%A7%D9%86-%D9%BE%D8%B0%DB%8C%D8%B1" target="_blank">حل ۸۰ درصد مشکلات بردسکن با تقویت رویکرد محله‌محوری امکان‌پذیر است</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 مهر</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۳:۰۰:۱۸</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.mehrnews.com/news/7059350/%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-%D8%A7%D9%84%D8%B2%DB%8C%D8%AF%DB%8C-%D8%A7%D8%B2-%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%A2%D9%85%D8%A7%D8%AF%DA%AF%DB%8C-%DA%AF%D8%B1%D9%88%D9%87-%D9%87%D8%A7%DB%8C-%D9%85%D9%82%D8%A7%D9%88%D9%85%D8%AA-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D8%AF%D9%87%DB%8C" target="_blank">استقبال الزیدی از اعلام آمادگی گروه‌های مقاومت برای ساماندهی سلاح</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 مهر</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۲:۵۹:۵۷</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.mehrnews.com/news/7059383/%D8%B3%D8%B1%D9%84%D8%B4%DA%A9%D8%B1-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87%DB%8C-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%85-%D8%A7%D8%B2-%D9%82%D8%A7%D8%AA%D9%84%D8%A7%D9%86-%D8%A7%D9%85%D8%A7%D9%85-%D8%B4%D9%87%DB%8C%D8%AF-%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8-%D9%82%D8%B7%D8%B9%DB%8C-%D8%A7%D8%B3%D8%AA" target="_blank">سرلشکر عبداللهی: انتقام از قاتلان امام شهید انقلاب قطعی‌ است</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 مهر</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۲:۵۷:۳۰</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.mehrnews.com/news/7059380/%D9%88%D8%AD%D8%AF%D8%AA-%D9%88-%D8%AA%D8%A8%D8%B9%DB%8C%D8%AA-%D8%A7%D8%B2-%D9%88%D9%84%D8%A7%DB%8C%D8%AA-%D8%B1%D9%85%D8%B2-%D8%A7%D9%82%D8%AA%D8%AF%D8%A7%D8%B1-%D8%AC%D8%A7%D9%85%D8%B9%D9%87-%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C-%D8%A7%D8%B3%D8%AA" target="_blank">وحدت و تبعیت از ولایت، رمز اقتدار جامعه اسلامی است</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 مهر</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۲:۵۵:۳۳</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.mehrnews.com/news/7059382/%D9%88%D8%A7%DA%98%DA%AF%D9%88%D9%86%DB%8C-%D9%BE%DA%98%D9%88-%DB%B2%DB%B0%DB%B6-%D8%AF%D8%B1-%D8%A7%D8%AA%D9%88%D8%A8%D8%A7%D9%86-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D9%82%D9%85-%D8%A8%D8%A7-%DB%B2-%D9%85%D8%B5%D8%AF%D9%88%D9%85" target="_blank">واژگونی پژو ۲۰۶ در اتوبان تهران ـ قم با ۲ مصدوم</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 مهر</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۲:۵۴:۵۰</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.mehrnews.com/news/7059379/%D9%85%DB%8C%D8%B1%D8%AF%D8%A7%D9%85%D8%A7%D8%AF-%D9%86%D8%B3%D9%84-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%B3%DB%8C%D8%B1%D9%87-%D9%85%D8%AF%D8%A7%D8%AD%D8%A7%D9%86-%D9%BE%DB%8C%D8%B4%DA%A9%D8%B3%D9%88%D8%AA-%D9%85%D8%B3%DB%8C%D8%B1-%D8%B3%D8%AA%D8%A7%DB%8C%D8%B4%DA%AF%D8%B1%DB%8C-%D8%B1%D8%A7" target="_blank">میرداماد: نسل امروز باید سیره مداحان پیشکسوت مسیر ستایشگری را بشناسد</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 مهر</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۲:۴۷:۲۹</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2319456" target="_blank">فریبرز می‌دانست الهام از چه چیزی می‌ترسد؛ حضانت دختر را به بهای بخشیدن مهریه خواست</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 خبرآنلاین</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۲:۴۶:۲۶</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.mehrnews.com/news/7059378/%D9%85%D8%B1%D8%AF%D9%85-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AA%D8%B1%D8%A8%DB%8C%D8%AA-%DB%8C%D8%A7%D9%81%D8%AA%D9%87-%D9%85%DA%A9%D8%AA%D8%A8-%D8%A7%D8%B3%D9%84%D8%A7%D9%85-%D9%88-%D8%B1%D9%87%D8%A8%D8%B1%DB%8C-%D9%87%D8%B3%D8%AA%D9%86%D8%AF" target="_blank">مردم ایران تربیت یافته مکتب اسلام و رهبری هستند</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 مهر</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۲:۴۵:۲۸</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.mehrnews.com/news/7059377/%D8%B1%D8%A7%D9%87%D9%BE%DB%8C%D9%85%D8%A7%DB%8C%DB%8C-%D9%88-%D8%AA%D8%B4%DA%A9%DB%8C%D9%84-%D8%B2%D9%86%D8%AC%DB%8C%D8%B1%D9%87-%D8%A7%D9%86%D8%B3%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%DA%86%D9%86%D8%A7%D8%B1%D8%A7%D9%86" target="_blank">راهپیمایی و تشکیل زنجیره انسانی در چناران</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 مهر</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۲:۳۴:۰۲</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.mehrnews.com/news/7059376/%D8%AF%D8%A7%D8%AF%D8%A2%D9%81%D8%B1%DB%8C%D9%86-%D8%A8%D8%B5%DB%8C%D8%B1%D8%AA-%D9%88-%D8%AA%D8%A7%D8%A8-%D8%A2%D9%88%D8%B1%DB%8C-%D8%AF%D9%88-%D9%85%D8%A4%D9%84%D9%81%D9%87-%D9%85%D9%87%D9%85-%D8%B9%D8%A8%D9%88%D8%B1-%D8%A7%D8%B2-%D9%81%D8%AA%D9%86%D9%87-%D9%87%D8%A7%D8%B3%D8%AA" target="_blank">دادآفرین: بصیرت و تاب‌آوری، دو مؤلفه مهم عبور از فتنه‌هاست</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 مهر</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۲:۳۰:۰۶</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2320913" target="_blank">آب‌گرفتگی معابر شهر اهواز در ایران پس‌از باران</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 خبرآنلاین</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۲:۳۰:۰۰</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2320981" target="_blank">هشدار هواشناسی تهران نسبت به بارش برف و باران و سرما در پایتخت</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 خبرآنلاین</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۲:۱۷:۳۱</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.isna.ir/news/1405101005914/%D9%87%D8%AF%D9%81-%D8%AF%D8%B4%D9%85%D9%86%D8%A7%D9%86-%D8%A7%DB%8C%D8%AC%D8%A7%D8%AF-%D8%B4%DA%A9%D8%A7%D9%81-%D8%AF%D8%B1-%D9%88%D8%AD%D8%AF%D8%AA-%D9%85%D9%84%D8%AA-%D9%87%D8%A7%DB%8C-%D9%85%D9%86%D8%B7%D9%82%D9%87-%D8%A7%D8%B3%D8%AA" target="_blank">هدف دشمنان ایجاد شکاف در وحدت ملت‌های منطقه است</a></div>
+      <div class="title"><a href="https://www.isna.ir/news/1405101006061/%D8%A7%D8%B2-%D8%B2%D9%85%DB%8C%D9%86-%DA%AF%D8%B0%D8%A7%D8%B4%D8%AA%D9%86-%D8%B3%D9%84%D8%A7%D8%AD-%D8%AA%D8%A7-%D8%A2%D8%A8%D8%A7%D8%AF%D8%A7%D9%86%DB%8C-%D8%B1%D9%88%D8%A7%DB%8C%D8%AA-%D8%B7%D8%B1%D8%AD-%D8%A7%D8%AD%D8%B1%D8%A7%D8%B1-%D8%AD%D8%A7%D8%AC-%D9%82%D8%A7%D8%B3%D9%85-%D8%AF%D8%B1" target="_blank">از زمین‌گذاشتن سلاح تا آبادانی/ روایت «طرح احرار» حاج قاسم در جنوب کرمان</a></div>
       <div class="meta">
         <span class="source">🇮🇷 ایسنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۲:۱۴:۳۴</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۹:۵۵</span>
       </div>
     </div>
     <div class="card">
-      <div class="title"><a href="https://www.isna.ir/news/1405100905586/%D8%AA%D8%BA%DB%8C%DB%8C%D8%B1%D8%A7%D8%AA%DB%8C-%DA%A9%D9%87-%D8%B4%D8%B1%DA%A9%D8%AA-%D8%A7%D8%B3%D9%BE%DB%8C%D8%B3-%D8%A7%DB%8C%DA%A9%D8%B3-%D8%AF%D8%B1-%D8%B3%D8%A7%D9%84-%DB%B2%DB%B0%DB%B2%DB%B6-%D9%BE%D8%B4%D8%AA-%DA%AF%D8%B0%D8%A7%D8%B4%D8%AA" target="_blank">تغییراتی که شرکت «اسپیس‌ایکس» در سال ۲۰۲۶ پشت گذاشت</a></div>
+      <div class="title"><a href="https://www.mehrnews.com/news/7059547/%D8%A8%D8%A7%D8%B1%D8%B4-%D8%A8%D8%B1%D9%81-%D8%AF%D8%B1-%D8%A7%DB%8C%D9%84%D8%A7%D9%85" target="_blank">بارش برف در ایلام</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 مهر</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۹:۱۵</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.isna.ir/news/1405101006060/%D8%AB%D8%A8%D8%AA-%D9%86%D8%A7%D9%85-%D9%86%D8%A7%D9%85-%D8%A8%DB%8C%D8%B4-%D8%A7%D8%B2-%D9%86%DB%8C%D9%85-%D9%85%DB%8C%D9%84%DB%8C%D9%88%D9%86-%D8%AF%D8%A7%D9%88%D8%B7%D9%84%D8%A8-%D8%AF%D8%B1-%D8%A2%D8%B2%D9%85%D9%88%D9%86-%D8%A7%D8%B1%D8%B4%D8%AF-%DB%B1%DB%B4%DB%B0%DB%B6" target="_blank">ثبت نام نام بیش از نیم میلیون داوطلب در آزمون ارشد ۱۴۰۶</a></div>
       <div class="meta">
         <span class="source">🇮🇷 ایسنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۲:۰۸:۰۰</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۹:۰۰</span>
       </div>
     </div>
     <div class="card">
-      <div class="title"><a href="https://www.isna.ir/news/1405100804416/%D8%A7%DB%8C%D9%86-%D9%82%D8%A7%D8%A8%D9%84%DB%8C%D8%AA-%D8%B3%D8%A7%D8%AF%D9%87-%D8%AF%D8%B1-%DA%AF%D9%88%D8%B4%DB%8C-%D9%87%D8%A7-%D9%87%D9%85%DA%86%D9%86%D8%A7%D9%86-%D9%85%D8%AD%D8%A8%D9%88%D8%A8-%D9%85%D8%A7%D9%86%D8%AF" target="_blank">این قابلیت ساده در گوشی‌ها همچنان محبوب ماند</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 ایسنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۲:۰۰:۰۰</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.isna.ir/news/1405100905570/%D8%A8%D8%A7%D8%B1%D8%B4-%D9%87%D8%A7%DB%8C-%D8%B2%D9%85%D8%B3%D8%AA%D8%A7%D9%86-%D8%A7%D9%85%D8%B3%D8%A7%D9%84-%D8%A7%D8%B2-%DB%B5%DB%B0-%D8%B3%D8%A7%D9%84-%DA%AF%D8%B0%D8%B4%D8%AA%D9%87-%D8%A8%DB%8C%D8%B4%D8%AA%D8%B1-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%A8%D9%88%D8%AF-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86" target="_blank">بارش های زمستان امسال از ۵۰ سال گذشته بیشتر خواهد بود/سازمان مدیریت بحران آمادگی دارد</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 ایسنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۱:۴۶:۰۰</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.imna.ir/news/1032433/%D8%B1%D9%81%D8%B9-%D9%85%D9%88%D8%A7%D9%86%D8%B9-%D8%AA%D9%88%D9%84%DB%8C%D8%AF-%D9%88-%D8%B3%D8%B1%D9%85%D8%A7%DB%8C%D9%87-%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%A7%D8%B1%D8%AF%D8%A8%DB%8C%D9%84-%D8%A8%D8%A7-%D9%87%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B3%D8%AA%DA%AF%D8%A7%D9%87-%D9%87%D8%A7%DB%8C" target="_blank">رفع موانع تولید و سرمایه‌گذاری در اردبیل با هم‌افزایی دستگاه‌های اجرایی و قضایی</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 ایمنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۱:۰۱:۰۰</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.irna.ir/news/86364175/%D8%AD%D9%85%D9%84%D9%87-%D9%86%D8%B8%D8%A7%D9%85%DB%8C%D8%A7%D9%86-%D8%B5%D9%87%DB%8C%D9%88%D9%86%DB%8C%D8%B3%D8%AA-%D8%A8%D9%87-%D8%B1%D9%88%D8%B3%D8%AA%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B1-%D8%AD%D9%88%D9%85%D9%87-%D8%AF%D8%B1%D8%B9%D8%A7-%D8%AF%D8%B1-%D8%AC%D9%86%D9%88%D8%A8-%D8%B3%D9%88%D8%B1%DB%8C%D9%87" target="_blank">حمله نظامیان صهیونیست به روستایی در حومه درعا در جنوب سوریه</a></div>
+      <div class="title"><a href="https://www.irna.ir/news/86364379/%D9%81%D8%B1%DB%8C%D8%AF%D9%88%D9%86%D8%B4%D9%87%D8%B1-%D8%A8%D8%A7-%DB%B1%DB%B0-%DB%B1-%D9%85%DB%8C%D9%84%DB%8C%D9%85%D8%AA%D8%B1-%D8%A8%DB%8C%D8%B4%D8%AA%D8%B1%DB%8C%D9%86-%D8%A8%D8%A7%D8%B1%D9%86%D8%AF%DA%AF%DB%8C-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86-%D8%B1%D8%A7-%D8%AF%D8%A7%D8%B4%D8%AA" target="_blank">فریدونشهر با ۱۰.۱ میلیمتر بیشترین بارندگی اصفهان را داشت</a></div>
       <div class="meta">
         <span class="source">🇮🇷 ایرنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۰:۵۶:۳۳</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۸:۰۳</span>
       </div>
     </div>
     <div class="card">
-      <div class="title"><a href="https://www.imna.ir/news/1032424/%D9%BE%DB%8C%D8%B4-%D8%A8%DB%8C%D9%86%DB%8C-%D9%87%D9%88%D8%A7%D8%B4%D9%86%D8%A7%D8%B3%DB%8C-%D9%85%D8%B4%D9%87%D8%AF-%D9%88-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D9%87-%D9%86%D8%A7%D9%BE%D8%A7%DB%8C%D8%AF%D8%A7%D8%B1" target="_blank">پیش‌ بینی هواشناسی مشهد و خراسان رضوی/ تقویت سامانه ناپایدار از عصر فردا پنج‌شنبه</a></div>
+      <div class="title"><a href="https://www.mehrnews.com/news/7059544/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D9%82%D8%B1%D8%A2%D9%86-%D8%AF%D8%B1-%D9%85%D8%B3%D8%A7%D8%AC%D8%AF-%D9%88-%D8%B1%D9%88%D8%B3%D8%AA%D8%A7%D9%87%D8%A7-%D8%B1%D8%A7%D9%87-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D8%B9%D8%B2%D8%AA-%D8%AC%D8%A7%D9%85%D8%B9%D9%87-%D8%A7%D8%B3%D9%84%D8%A7%D9%85%DB%8C-%D8%A7%D8%B3%D8%AA" target="_blank">مولوی کریم زایی: عزت مسلمانان در گرو گسترش تعلیم قرآن و حدیث است</a></div>
       <div class="meta">
-        <span class="source">🇮🇷 ایمنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۰:۴۴:۳۳</span>
+        <span class="source">🇮🇷 مهر</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۶:۴۱</span>
       </div>
     </div>
     <div class="card">
-      <div class="title"><a href="https://www.imna.ir/news/1032431/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D9%87%D8%A7%DB%8C-%D8%B1%D9%88%D8%B2-%D8%B1%D8%B4%D8%AA-%D8%A8%D8%A7%DB%8C%D8%AF-%D9%85%D8%AD%D9%84%D9%87-%D9%85%D8%AD%D9%88%D8%B1-%D9%88-%D9%85%D8%AA%D9%86%D8%A7%D8%B3%D8%A8-%D8%A8%D8%A7-%D9%87%D9%88%DB%8C%D8%AA-%D8%AA%D8%A7%D8%B1%DB%8C%D8%AE%DB%8C-%D8%B4%D9%87%D8%B1" target="_blank">برنامه‌های روز رشت باید محله‌محور و متناسب با هویت تاریخی شهر باشد</a></div>
+      <div class="title"><a href="https://www.mehrnews.com/news/7059509/%D9%BE%D9%84%D8%A7%D9%86-%D8%B9%D9%84%D8%A7%D8%A6%D9%85-%D9%88-%D8%AA%D8%AC%D9%87%DB%8C%D8%B2%D8%A7%D8%AA-%D8%A8%D8%A7%D9%86%D8%AF-%D8%AF%D9%88%D9%85-%D9%85%D8%AD%D9%88%D8%B1-%D8%B3%D8%A7%D8%AD%D9%84%DB%8C-%D8%A8%D9%88%D8%B4%D9%87%D8%B1-%DA%AF%D9%86%D8%A7%D9%88%D9%87-%D9%86%D9%87%D8%A7%DB%8C%DB%8C" target="_blank">پلان علائم و تجهیزات باند دوم محور ساحلی بوشهر - گناوه نهایی می‌شود</a></div>
       <div class="meta">
-        <span class="source">🇮🇷 ایمنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۰:۱۲:۳۵</span>
+        <span class="source">🇮🇷 مهر</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۶:۰۲</span>
       </div>
     </div>
     <div class="card">
-      <div class="title"><a href="https://www.imna.ir/news/1032428/%D9%BE%D8%AE%D8%B4-%D8%B2%D9%86%D8%AF%D9%87-%D8%A8%D8%A7%D8%B2%DB%8C-%DA%86%D9%84%D8%B3%DB%8C-%D9%88-%D8%A7%DB%8C%D9%BE%D8%B3%D9%88%D9%88%DB%8C%DA%86-%D9%BE%D8%AE%D8%B4-%D8%A7%D8%B2-%D8%A2%D9%BE%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D8%B3%D9%BE%D8%B1%D8%AA" target="_blank">پخش زنده بازی چلسی و ایپسوویچ + پخش از آپارات اسپرت</a></div>
+      <div class="title"><a href="https://www.irna.ir/news/86364325/%DA%A9%D8%A7%D9%87%D8%B4-%D8%AF%D9%85%D8%A7%DB%8C-%DB%B1%DB%B2-%D8%AF%D8%B1%D8%AC%D9%87-%D8%A7%DB%8C-%D8%AF%D8%B1-%DA%AF%DB%8C%D9%84%D8%A7%D9%86" target="_blank">کاهش دمای ۱۲ درجه‌ای در گیلان</a></div>
       <div class="meta">
-        <span class="source">🇮🇷 ایمنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۰:۱۰:۵۰</span>
+        <span class="source">🇮🇷 ایرنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۵:۲۳</span>
       </div>
     </div>
     <div class="card">
-      <div class="title"><a href="https://www.imna.ir/news/1032423/%D8%B3%D8%B1%D9%84%D8%B4%DA%A9%D8%B1-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%87%DB%8C-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%85-%D8%A7%D8%B2-%D9%82%D8%A7%D8%AA%D9%84%D8%A7%D9%86-%D8%A7%D9%85%D8%A7%D9%85-%D8%B4%D9%87%DB%8C%D8%AF-%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8-%D9%82%D8%B7%D8%B9%DB%8C-%D8%A7%D8%B3%D8%AA" target="_blank">سرلشکر عبدالهی: انتقام از قاتلان امام شهید انقلاب قطعی‌ است</a></div>
+      <div class="title"><a href="https://www.isna.ir/news/1405101006057/%D8%B4%D9%87%D8%B1-%D8%A2%D9%87%D8%B3%D8%AA%D9%87-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA-%D9%85%D8%B9%D9%86%D8%A7-%D8%A8%D9%87-%D8%B2%D9%86%D8%AF%DA%AF%DB%8C-%D8%B4%D9%87%D8%B1%DB%8C" target="_blank">شهر آهسته: بازگشت معنا به زندگی شهری</a></div>
       <div class="meta">
-        <span class="source">🇮🇷 ایمنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۱۹:۴۰:۲۴</span>
+        <span class="source">🇮🇷 ایسنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۵:۱۷</span>
       </div>
     </div>
     <div class="card">
-      <div class="title"><a href="https://www.imna.ir/news/1032417/%D9%BE%D9%84%D9%85%D8%A8-%D8%B3%D9%87-%D9%88%D8%A7%D8%AD%D8%AF-%D8%B5%D9%86%D9%81%DB%8C-%D9%BE%D8%B1%D9%86%D8%AF%D9%87-%D9%81%D8%B1%D9%88%D8%B4%DB%8C-%D9%88-%D8%B0%D8%A8%D8%AD-%D8%BA%DB%8C%D8%B1%D9%85%D8%AC%D8%A7%D8%B2-%D8%B7%DB%8C%D9%88%D8%B1-%D8%AF%D8%B1-%D9%85%D9%86%D8%B7%D9%82%D9%87-%DB%B9-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86" target="_blank">پلمب سه واحد صنفی پرنده‌فروشی و ذبح غیرمجاز طیور در منطقه ۹ اصفهان</a></div>
+      <div class="title"><a href="https://www.mehrnews.com/news/7059479/%D8%A8%D8%B1-%D9%85%D8%AF%D8%A7%D8%B1-%D8%A7%D9%86%D8%AF%DB%8C%D8%B4%D9%87-%D9%81%D8%B1%D8%B5%D8%AA-%D9%87%D9%85-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%DB%8C-%D8%AC%D9%87%D8%A7%D8%AF%DA%AF%D8%B1%D8%A7%D9%86-%D8%AA%D8%A8%DB%8C%DB%8C%D9%86-%D8%AF%D8%B1-%DA%86%D9%87%D8%A7%D8%B1%D9%85%D8%AD%D8%A7%D9%84-%D9%88" target="_blank">«بر مدار اندیشه»؛ فرصت هم‌افزایی جهادگران تبیین در چهارمحال و بختیاری</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 مهر</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۴:۰۳</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.irna.ir/news/86363651/%DB%B4%DB%B5%DB%B0%DB%B0-%D9%85%D8%B4%D8%AA%D8%B1%DA%A9-%D8%A8%D8%B1%D9%82-%D8%AF%D8%B1-%D8%B2%D9%86%D8%AC%D8%A7%D9%86-%DB%B2-%DB%B5-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D8%A7%D9%84%DA%AF%D9%88-%D9%85%D8%B5%D8%B1%D9%81-%D9%85%DB%8C-%DA%A9%D9%86%D9%86%D8%AF" target="_blank">۴۵۰۰ مشترک برق در زنجان ۲.۵ برابر الگو مصرف می‌کنند</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 ایرنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۳:۰۰</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.irna.ir/photo/86364359/%D9%87%D9%85%D8%A7%DB%8C%D8%B4-%D9%85%D8%B5%D8%A8%D8%A7%D8%AD-%D9%BE%D8%A7%D8%B1%D8%B3%D8%A7%DB%8C%D8%A7%D9%86" target="_blank">همایش «مصباح پارسایان»</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 ایرنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۲:۵۴</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.mehrnews.com/news/7059499/%D9%85%D9%88%D9%84%D9%88%DB%8C-%D8%AF%D8%B1%D9%88%DB%8C%D8%B4%DB%8C-%D9%88%D8%B7%D9%86-%D8%AF%D9%88%D8%B3%D8%AA%DB%8C-%D8%A7%D8%B2-%D8%A8%D8%A7%D9%88%D8%B1%D9%87%D8%A7%DB%8C-%D8%AF%DB%8C%D9%86%DB%8C-%D9%85%D8%B1%D8%AF%D9%85-%D8%A8%D9%84%D9%88%DA%86-%D8%A7%D8%B3%D8%AA" target="_blank">مولوی درویشی: وطن‌دوستی از باورهای دینی مردم بلوچ است</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 مهر</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۲:۳۷</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.mehrnews.com/news/7059520/%DA%86%D8%A7%D9%84%D8%B4-%DA%AF%D8%B1%D9%86%D8%AF%D9%BE%D8%B1%DB%8C-%D8%A8%D8%AF%D9%88%D9%86-%D8%AF%D9%88-%D8%B3%D8%B1%DA%AF%D8%B1%D9%88%D9%87-%DA%A9%DB%8C%D8%A7%D9%86%DB%8C-%D9%88-%D8%A8%D8%B1%D8%AE%D9%88%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D8%AE%D8%B7-%D8%AE%D9%88%D8%B1%D8%AF%D9%86%D8%AF" target="_blank">چالش گرندپری بدون دو سرگروه؛ کیانی و برخورداری خط خوردند؟</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 مهر</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۲:۳۶</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.imna.ir/news/1032513/%D8%A2%D9%84%D9%88%D8%AF%DA%AF%DB%8C-%D9%87%D9%88%D8%A7%DB%8C-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%BE%D9%86%D8%AC%D8%B4%D9%86%D8%A8%D9%87-%DB%B1%DB%B0-%D8%AF%DB%8C-%D8%AC%D8%AF%D9%88%D9%84-%D8%B4%D8%A7%D8%AE%D8%B5-%DA%A9%DB%8C%D9%81%DB%8C%D8%AA-%D9%87%D9%88%D8%A7" target="_blank">آلودگی هوای اصفهان، امروز پنجشنبه ۱۰ دی + جدول شاخص کیفیت هوا به تفکیک مناطق</a></div>
       <div class="meta">
         <span class="source">🇮🇷 ایمنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۱۹:۳۹:۰۴</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۲:۰۵</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.irna.ir/news/86364361/%D9%88%D8%AF%D8%A7%D8%B9-%D8%A8%D8%A7-%D9%BE%DB%8C%DA%A9%D8%B1-%D8%B4%D9%87%DB%8C%D8%AF-%D8%B1%D8%B6%D8%A7-%D8%B4%D9%87%D8%B1%D8%A7%D8%A8%DB%8C-%D9%81%D8%B1%D8%A7%D9%87%D8%A7%D9%86%DB%8C-%D8%AA%D8%A7-%D8%AE%D8%A7%D9%86%D9%87-%D8%A7%D8%A8%D8%AF%DB%8C-%D8%AF%D8%B1-%D8%AA%D9%87%D8%B1%D8%A7%D9%86" target="_blank">وداع با پیکر شهید رضا شهرابی فراهانی تا خانه ابدی در تهران</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 ایرنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۱:۴۶</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.mehrnews.com/news/7059536/%D8%B3%D8%A7%D8%AE%D8%AA-%DB%B9%DB%B0%DB%B0-%D9%88%D8%A7%D8%AD%D8%AF-%D9%85%D8%B3%DA%A9%D9%88%D9%86%DB%8C-%D8%AF%DB%8C%DA%AF%D8%B1-%D8%AF%D8%B1-%D8%B4%D9%87%D8%B1%DA%A9-%D8%B5%DB%8C%D8%A7%D8%AF-%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2%DB%8C-%D8%A8%DB%8C%D8%B1%D8%AC%D9%86%D8%AF" target="_blank">ساخت ۹۰۰ واحد مسکونی جدید در شهرک صیاد شیرازی بیرجند</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 مهر</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۱:۱۷</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.irna.ir/news/86364364/%D8%AF%DB%8C%D9%88%D8%A7%D9%86-%D8%B9%D8%A7%D9%84%DB%8C-%D8%A8%D8%B1%D8%B2%DB%8C%D9%84-%D8%AF%D8%B1%D8%AE%D9%88%D8%A7%D8%B3%D8%AA-%DA%A9%D8%A7%D9%87%D8%B4-%D9%85%D8%AC%D8%A7%D8%B2%D8%A7%D8%AA-%DA%98%D8%A7%D8%A6%DB%8C%D8%B1-%D8%A8%D9%88%D9%84%D8%B3%D9%88%D9%86%D8%A7%D8%B1%D9%88-%D8%B1%D8%A7-%D8%B1%D8%AF-%DA%A9%D8%B1%D8%AF" target="_blank">دیوان عالی برزیل درخواست کاهش مجازات ژائیر بولسونارو را رد کرد</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 ایرنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۱:۱۴</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.mehrnews.com/news/7059518/%D9%88%D8%A7%DA%AF%D8%B0%D8%A7%D8%B1%DB%8C-%D8%B2%D9%85%DB%8C%D9%86-%D8%A8%D8%AF%D9%88%D9%86-%D8%AA%D8%A3%D9%85%DB%8C%D9%86-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D9%BE%D8%B4%D8%AA%DB%8C%D8%A8%D8%A7%D9%86-%D8%B3%DA%A9%D9%88%D9%86%D8%AA-%D9%BE%D8%A7%DB%8C%D8%AF%D8%A7%D8%B1-%D8%A7%DB%8C%D8%AC%D8%A7%D8%AF-%D9%86%D9%85%DB%8C-%DA%A9%D9%86%D8%AF" target="_blank">واگذاری زمین بدون تأمین خدمات پشتیبان، سکونت پایدار ایجاد نمی‌کند</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 مهر</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۰:۵۴</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.mehrnews.com/news/7059485/%D8%AA%D8%AD%D9%88%DB%8C%D9%84-%DB%B1%DB%B5-%D9%87%D8%B2%D8%A7%D8%B1-%D9%88%D8%A7%D8%AD%D8%AF-%D9%85%D8%B3%DA%A9%D9%88%D9%86%DB%8C-%D9%88-%D9%82%D8%B7%D8%B9%D9%87-%D8%B2%D9%85%DB%8C%D9%86-%D8%A8%D9%87-%D9%85%D8%AA%D9%82%D8%A7%D8%B6%DB%8C%D8%A7%D9%86-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%AC%D9%86%D9%88%D8%A8%DB%8C" target="_blank">تحویل ۱۵ هزار واحد مسکونی و قطعه زمین به متقاضیان خراسان جنوبی امروز</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 مهر</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۰:۱۳</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.mehrnews.com/news/7059533/%DA%AF%D8%B1%D9%81%D8%AA%D8%A7%D8%B1%DB%8C-%DB%B5%DB%B0%DB%B0-%D9%86%D9%81%D8%B1-%D8%AF%D8%B1-%DA%A9%D9%88%D9%84%D8%A7%DA%A9-%D9%85%D8%AD%D9%88%D8%B1-%DA%A9%D9%88%D9%87%D8%B1%D9%86%DA%AF-%D8%A8%D9%87-%D9%85%D8%B3%D8%AC%D8%AF%D8%B3%D9%84%DB%8C%D9%85%D8%A7%D9%86" target="_blank">گرفتاری ۵۰۰ نفر در کولاک محور کوهرنگ به مسجدسلیمان</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 مهر</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۰:۰۰</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2321036" target="_blank">یرواند آبراهامیان:  ریشه‌های انقلاب ۵۷ در کودتای ۲۸ مرداد ۳۲ نهفته بود</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 خبرآنلاین</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۲۹:۲۶</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2321048" target="_blank">هزاران آیفون آلوده شدند/ بدافزار جدید آیفون چگونه از سد سیستم‌های امنیتی عبور می‌کند؟</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 خبرآنلاین</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۲۹:۰۰</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.irna.ir/news/86364228/%D9%86%D8%AE%D8%B3%D8%AA%DB%8C%D9%86-%D8%B3%D9%85%D9%BE%D9%88%D8%B2%DB%8C%D9%88%D9%85-%D9%85%D8%B7%D8%A7%D9%84%D8%B9%D8%A7%D8%AA-%D9%BE%DB%8C%D8%B4-%D8%A8%D8%A7%D9%84%DB%8C%D9%86%DB%8C-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%DB%8C-%D8%A7%D9%85-%D8%A7%D8%B3-%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1-%D8%B4%D8%AF" target="_blank">نخستین سمپوزیوم مطالعات پیش‌بالینی بیماری ام‌اس برگزار شد</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 ایرنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۲۸:۳۶</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.irna.ir/news/86364351/%D9%88%D8%A7%DA%98%DA%AF%D9%88%D9%86%DB%8C-%D8%B3%D9%85%D9%86%D8%AF-%D8%AF%D8%B1-%D9%85%D8%AD%D9%88%D8%B1-%D8%B2%D8%A7%D9%87%D8%AF%D8%A7%D9%86-%D9%86%D9%87%D8%A8%D9%86%D8%AF%D8%A7%D9%86-%D9%82%D8%B1%D8%A8%D8%A7%D9%86%DB%8C-%DA%AF%D8%B1%D9%81%D8%AA" target="_blank">واژگونی سمند در محور زاهدان - نهبندان قربانی گرفت</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 ایرنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۲۵:۳۲</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.imna.ir/news/1032533/%D8%A7%D8%AC%D8%B1%D8%A7%DB%8C-%D8%B7%D8%B1%D8%AD-%DA%A9%D9%86%D8%AA%D8%B1%D9%84-%D9%88-%D9%BE%D8%A7%DB%8C%D8%B4-%D9%86%D8%A7%D9%88%DA%AF%D8%A7%D9%86-%D8%AD%D9%85%D9%84-%D9%88%D9%86%D9%82%D9%84-%D8%A8%D8%A7%D8%B1-%D9%88-%D9%85%D8%B3%D8%A7%D9%81%D8%B1-%D8%AF%D8%B1-%D9%85%D8%AD%D9%88%D8%B1%D9%87%D8%A7%DB%8C" target="_blank">اجرای طرح کنترل و پایش ناوگان حمل‌ونقل بار و مسافر در محورهای استان مرکزی</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 ایمنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۲۵:۱۵</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.isna.ir/news/1405101006052/%D8%AA%D9%88%D8%B3%D8%B9%D9%87-%D9%85%D9%84%DB%8C-%D8%B7%D8%B1%D8%AD-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D9%85%D8%AD%D9%84%D9%87-%D9%85%D8%AD%D9%88%D8%B1-%D8%A8%D8%B2%D9%88%D8%AF%DB%8C-%D8%AB%D8%A8%D8%AA-%DB%B2%DB%B4-%D9%87%D8%B2%D8%A7%D8%B1-%D9%88-%DB%B8%DB%B6%DB%B5-%D8%B4%D9%88%D8%B1%D8%A7%DB%8C" target="_blank">توسعه ملی طرح مدیریت محله‌محور، بزودی/ثبت ۲۴ هزار و ۸۶۵ شورای پیشرفت محله در کشور</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 ایسنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۲۴:۰۹</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.isna.ir/news/1405101006049/%D9%88%D8%A7%DA%98%DA%AF%D9%88%D9%86%DB%8C-%D8%AE%D9%88%D8%AF%D8%B1%D9%88%DB%8C-%D8%B3%D9%85%D9%86%D8%AF-%D8%AF%D8%B1-%D9%85%D8%AD%D9%88%D8%B1-%D8%B2%D8%A7%D9%87%D8%AF%D8%A7%D9%86-%D9%86%D9%87%D8%A8%D9%86%D8%AF%D8%A7%D9%86-%DB%8C%DA%A9-%D9%81%D9%88%D8%AA%DB%8C-%D9%88-%DB%8C%DA%A9-%D9%85%D8%B5%D8%AF%D9%88%D9%85" target="_blank">واژگونی خودروی سمند در محور زاهدان–نهبندان یک فوتی و یک مصدوم بر جای گذاشت</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 ایسنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۲۱:۱۰</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.imna.ir/news/1032523/%DB%B6%DB%B4-%D9%87%D8%B2%D8%A7%D8%B1-%D8%B1%D9%88%D8%AD%D8%A7%D9%86%DB%8C-%D8%AF%D8%B1-%D9%85%D8%B3%DB%8C%D8%B1-%D8%AA%D9%82%D9%88%DB%8C%D8%AA-%D8%B2%DB%8C%D8%B3%D8%AA-%D8%A8%D9%88%D9%85-%D8%AA%D8%B1%D8%A8%DB%8C%D8%AA%DB%8C-%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%B3%D8%A7%D8%B2%D9%85%D8%A7%D9%86%D8%AF%D9%87%DB%8C" target="_blank">۶۴ هزار روحانی در مسیر تقویت زیست‌بوم تربیتی مدارس سازماندهی می‌شوند</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 ایمنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۶:۵۷:۲۴</span>
       </div>
     </div>
   </div>
-  <div class="category-section" data-category="سیاسی">
-    <div class="category-title">🏛 سیاسی <span style="font-size:13px;background:#fff;color:#b30000;padding:0 10px;border-radius:12px;margin-right:8px;">14</span></div>
+  <div class="category-section" data-category="بین‌الملل">
+    <div class="category-title">🌍 بین‌الملل <span style="font-size:13px;background:#fff;color:#b30000;padding:0 10px;border-radius:12px;margin-right:8px;">4</span></div>
     <div class="card">
-      <div class="title"><a href="https://www.isna.ir/news/1405101005921/%D8%A7%D9%84%D8%B2%DB%8C%D8%AF%DB%8C-%D8%AF%D9%88%D9%84%D8%AA-%D8%A8%D8%A7-%D9%85%D8%B4%D8%A7%D8%B1%DA%A9%D8%AA-%D9%87%D9%85%D9%87-%D9%85%D8%B5%D9%85%D9%85-%D8%A8%D9%87-%D8%AD%D9%81%D8%A7%D8%B8%D8%AA-%D8%A7%D8%B2-%D8%AD%D8%A7%DA%A9%D9%85%DB%8C%D8%AA-%D8%A7%D9%85%D9%86%DB%8C%D8%AA-%D9%85%D8%B1%D8%AF%D9%85" target="_blank">الزیدی: دولت با مشارکت همه، مصمم به حفاظت از حاکمیت، امنیت مردم و اقتصاد کشور است</a></div>
+      <div class="title"><a href="https://www.irna.ir/news/86364373/%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D8%AD%D9%85%D9%84%D9%87-%D8%A8%D9%87-%D8%AA%D8%B9%D8%B2-%D8%A8%D8%A7-%D8%B3%D9%84%D8%A7%D8%AD-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7%DB%8C%DB%8C-%D8%A8%D9%88%D8%AF" target="_blank">عبدالسلام: حمله به تعز با سلاح آمریکایی بود</a></div>
       <div class="meta">
-        <span class="source">🇮🇷 ایسنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۳:۵۹:۵۷</span>
+        <span class="source">🇮🇷 ایرنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۴۱:۳۵</span>
       </div>
     </div>
     <div class="card">
-      <div class="title"><a href="https://www.isna.ir/news/1405101005920/%D8%B1%D9%88%D8%B3%DB%8C%D9%87-%D8%A7%D8%B2-%D8%A2%D8%BA%D8%A7%D8%B2-%D8%A2%D8%AA%D8%B4-%D8%A8%D8%B3-%D8%AC%D8%AF%DB%8C%D8%AF-%D8%AF%D8%B1-%D8%A7%D9%88%DA%A9%D8%B1%D8%A7%DB%8C%D9%86-%D8%AE%D8%A8%D8%B1-%D8%AF%D8%A7%D8%AF" target="_blank">روسیه از آغاز آتش‌بس جدید در اوکراین خبر داد</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 ایسنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۳:۵۱:۴۸</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.mehrnews.com/news/7059381/%D8%AD%D9%85%D8%A7%D8%B3%D9%87-%DB%B2%DB%B2-%DA%A9%DB%8C%D9%84%D9%88%D9%85%D8%AA%D8%B1%DB%8C-%D9%85%D8%B1%D8%AF%D9%85-%D9%88%D9%84%D8%A7%DB%8C%D8%AA%D9%85%D8%AF%D8%A7%D8%B1-%DB%8C%D8%B2%D8%AF" target="_blank">حماسه ۲۲ کیلومتری مردم ولایتمدار یزد</a></div>
+      <div class="title"><a href="https://www.mehrnews.com/news/7059517/%D8%B4%D9%86%D8%A7%D8%B3%D8%A7%DB%8C%DB%8C-%D8%B3%D9%87-%D9%85%D9%88%D8%B1%D8%AF-%D8%A7%D8%A8%D8%AA%D9%84%D8%A7-%D8%A8%D9%87-%D9%88%DB%8C%D8%B1%D9%88%D8%B3-%D9%85%D8%B1%D8%B3-%D8%AF%D8%B1-%DA%86%DB%8C%D9%86" target="_blank">شناسایی سه مورد ابتلا به ویروس مرس در چین</a></div>
       <div class="meta">
         <span class="source">🇮🇷 مهر</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۳:۱۷:۳۴</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۷:۱۶</span>
       </div>
     </div>
     <div class="card">
-      <div class="title"><a href="https://www.mehrnews.com/news/7059384/%D8%AD%D9%85%D8%A7%D8%B3%D9%87-%D8%AD%D8%B6%D9%88%D8%B1-%D9%85%D8%B1%D8%AF%D9%85-%D8%B2%D9%86%D8%AC%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B3%DB%8C%D8%B5%D8%AF-%D9%88-%D9%BE%D9%86%D8%AC%D9%85%DB%8C%D9%86-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%B4%D8%A8%D8%A7%D9%86%D9%87" target="_blank">حماسه حضور مردم زنجان در سیصد و پنجمین اجتماع شبانه</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 مهر</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۳:۱۶:۰۸</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.irna.ir/news/86364202/%DA%A9%D9%88%D8%A8%D8%A7-%D8%B7%D8%B1%D8%AD-%D9%87%D8%A7%DB%8C-%D8%A2%D9%85%D8%A7%D8%AF%D9%87-%D8%B3%D8%A7%D8%B2%DB%8C-%D9%85%D8%B1%D8%AF%D9%85-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AC%D9%86%DA%AF-%D8%A8%D8%A7-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C-%D9%85%DB%8C-%DA%A9%D9%86%D8%AF" target="_blank">کوبا طرح های آماده سازی مردم برای جنگ با آمریکا را بررسی می کند</a></div>
+      <div class="title"><a href="https://www.irna.ir/news/86364368/%D8%AA%D9%85%D8%AC%DB%8C%D8%AF-%D9%BE%D9%88%DA%86%D8%AA%DB%8C%D9%86%D9%88-%D8%A7%D8%B2-%D9%85%D8%A7%DB%8C%D9%86%D9%88-%D8%A7%D9%88-%DB%8C%DA%A9%DB%8C-%D8%A7%D8%B2-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D9%87%D8%A7%DB%8C-%D8%AC%D9%87%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA" target="_blank">تمجید پوچتینو از ماینو؛ او یکی از بهترین‌های جهان است</a></div>
       <div class="meta">
         <span class="source">🇮🇷 ایرنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۳:۰۰:۱۲</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۲۷:۵۱</span>
       </div>
     </div>
     <div class="card">
-      <div class="title"><a href="https://www.irna.ir/news/86364200/%D8%A2%D8%BA%D8%A7%D8%B2-%D8%A2%D8%AA%D8%B4-%D8%A8%D8%B3-%DB%B4%DB%B8-%D8%B3%D8%A7%D8%B9%D8%AA%D9%87-%D9%85%DB%8C%D8%A7%D9%86-%D8%B1%D9%88%D8%B3%DB%8C%D9%87-%D9%88-%D8%A7%D9%88%DA%A9%D8%B1%D8%A7%DB%8C%D9%86-%D8%A8%D9%87-%D9%85%D9%86%D8%A7%D8%B3%D8%A8%D8%AA-%D8%B3%D8%A7%D9%84-%D9%86%D9%88-%D9%85%DB%8C%D9%84%D8%A7%D8%AF%DB%8C" target="_blank">آغاز آتش‌بس ۴۸ ساعته میان روسیه و اوکراین به مناسبت سال نو میلادی</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 ایرنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۲:۵۳:۲۱</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.isna.ir/news/1405101005915/%D8%AC%D8%A7%D9%86-%D8%A8%D8%A7%D8%AE%D8%AA%D9%86-%DB%8C%DA%A9-%D8%B4%D9%87%D8%B1%D9%88%D9%86%D8%AF-%D8%B3%D9%88%D8%B1%DB%8C-%D8%AF%D8%B1-%D8%AD%D9%85%D9%84%D9%87-%D9%86%DB%8C%D8%B1%D9%88%D9%87%D8%A7%DB%8C-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84%DB%8C-%D8%A8%D9%87-%D8%B1%D9%88%D8%B3%D8%AA%D8%A7%DB%8C%DB%8C" target="_blank">جان باختن یک شهروند سوری در حمله نیروهای اسرائیلی به روستایی در حومه درعا</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 ایسنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۲:۴۳:۱۷</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.isna.ir/news/1405101005913/%D8%A7%D8%B5%D8%B1%D8%A7%D8%B1-%D9%86%D8%AA%D8%A7%D9%86%DB%8C%D8%A7%D9%87%D9%88-%D8%A8%D8%B1-%D8%B3%DA%A9%D9%88%D9%86%D8%AA-%D8%AF%D8%B1-%D8%A7%D9%82%D8%A7%D9%85%D8%AA%DA%AF%D8%A7%D9%87-%D9%86%D8%AE%D8%B3%D8%AA-%D9%88%D8%B2%DB%8C%D8%B1%DB%8C-%D8%A2%DB%8C%D8%B2%D9%86%DA%A9%D9%88%D8%AA-%D8%B1%D8%A7-%D8%A8%D8%A7" target="_blank">اصرار نتانیاهو بر سکونت در اقامتگاه نخست‌وزیری، آیزنکوت را با چالش مواجه کرد</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 ایسنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۲:۰۶:۰۸</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2320974" target="_blank">ترامپ امشب نشست ویژه در مورد ایران دارد/ سطح آماده‌باش اسرائیل بالا رفت</a></div>
+      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2321030" target="_blank">شناسایی سه مورد ابتلا به ویروس مرس در چین/ یک بیمار جان باخت</a></div>
       <div class="meta">
         <span class="source">🇮🇷 خبرآنلاین</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۱:۴۹:۱۱</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2320889" target="_blank">عملیات تعمیر ایستگاه فضایی بین‌المللی در شش ساعت</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 خبرآنلاین</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۱:۳۰:۰۰</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.imna.ir/news/1032410/%D8%AD%D9%85%D8%A7%D8%B3%D9%87-%DB%B9-%D8%AF%DB%8C-%D9%86%D9%85%D8%A7%D8%AF-%D8%A8%D8%B5%DB%8C%D8%B1%D8%AA-%D9%88-%D8%AD%D8%B6%D9%88%D8%B1-%D8%A2%DA%AF%D8%A7%D9%87%D8%A7%D9%86%D9%87-%D9%85%D8%B1%D8%AF%D9%85-%D8%AF%D8%B1-%D8%B5%DB%8C%D8%A7%D9%86%D8%AA-%D8%A7%D8%B2-%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8" target="_blank">حماسه ۹ دی نماد بصیرت و حضور آگاهانه مردم در صیانت از انقلاب اسلامی است</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 ایمنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۰:۴۶:۴۴</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.irna.ir/news/86364177/%D8%AA%D8%B1%D8%A7%D9%85%D9%BE-%DA%A9%D9%86%DA%AF%D8%B1%D9%87-%D8%B1%D8%A7-%D8%A7%D8%B2-%D8%AD%D9%85%D9%84%D8%A7%D8%AA-%D8%A8%D9%87-%DA%A9%D9%88%D8%A8%D8%A7-%D9%85%D8%B7%D9%84%D8%B9-%DA%A9%D8%B1%D8%AF" target="_blank">ترامپ کنگره را از حملات به کوبا مطلع کرد</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 ایرنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۰:۴۶:۰۷</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.imna.ir/news/1032432/%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%B3%DB%8C%D8%A7%D8%B3%D8%AA-%D9%87%D8%A7%DB%8C-%D8%AF%D9%88%D9%84%D8%AA-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%B1%D8%A7%D9%87-%D8%B1%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%AF%D8%A7%D9%85%D9%87-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2%D8%A7%D8%AA-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%DB%8C%D9%84" target="_blank">حزب‌الله: سیاست های دولت لبنان راه را برای ادامه تجاوزات اسرائیل هموار کرده است</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 ایمنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۰:۱۵:۳۸</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.imna.ir/news/1032425/%D9%85%D8%B1%D8%AF%D9%85-%DB%8C%D8%A7%D8%B3%D9%88%D8%AC-%D9%BE%D8%A7%DB%8C-%DA%A9%D8%A7%D8%B1-%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8-%D8%A7%DB%8C%D9%86%D8%AC%D8%A7-%D8%B4%D9%88%D8%B1-%D8%AD%D9%85%D8%A7%D8%B3%D9%87-%DA%AF%D8%B1%D9%85%D8%A7%D8%A8%D8%AE%D8%B4-%D8%AD%D8%B6%D9%88%D8%B1-%D8%A7%D8%B3%D8%AA" target="_blank">مردم یاسوج پای کار انقلاب؛ اینجا شور حماسه گرمابخش حضور است</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 ایمنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۰:۰۱:۴۹</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۱۴:۰۳</span>
       </div>
     </div>
   </div>
   <div class="category-section" data-category="اقتصادی">
-    <div class="category-title">💰 اقتصادی <span style="font-size:13px;background:#fff;color:#b30000;padding:0 10px;border-radius:12px;margin-right:8px;">9</span></div>
+    <div class="category-title">💰 اقتصادی <span style="font-size:13px;background:#fff;color:#b30000;padding:0 10px;border-radius:12px;margin-right:8px;">12</span></div>
     <div class="card">
-      <div class="title"><a href="https://www.irna.ir/news/86364159/%D8%A2%D8%AA%D8%B4-%D8%B3%D9%88%D8%B2%DB%8C-%D8%AF%D8%B1-%D8%B4%D9%87%D8%B1%DA%A9-%D8%B5%D9%86%D8%B9%D8%AA%DB%8C-%D8%A8%D8%A7%D8%A8%D9%84-%D9%87%D9%81%D8%AA-%D9%85%D8%B5%D8%AF%D9%88%D9%85-%D8%A8%D8%B1-%D8%AC%D8%A7-%DA%AF%D8%B0%D8%A7%D8%B4%D8%AA" target="_blank">آتش‌سوزی در شهرک صنعتی بابل هفت مصدوم بر جا گذاشت</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 ایرنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۳:۵۷:۵۷</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.isna.ir/news/1405100905606/%D8%AA%D8%B1%DA%A9%DB%8C%D8%A8-%D9%85%D9%86%D8%A7%D8%B3%D8%A8-%D9%85%D8%AD%D8%B5%D9%88%D9%84%D8%A7%D8%AA-%DA%A9%D8%B4%D8%A7%D9%88%D8%B1%D8%B2%DB%8C-%DA%A9%D9%85-%D8%A2%D8%A8-%D8%A8%D8%B1-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%BE%D8%A7%DB%8C%D8%AF%D8%A7%D8%B1%DB%8C-%D8%A8%D9%87%D8%AA%D8%B1" target="_blank">ترکیب مناسب «محصولات کشاورزی کم‌آب‌بر» برای پایداری بهتر</a></div>
+      <div class="title"><a href="https://www.isna.ir/news/1405101006063/%D8%B5%D8%AF%D9%88%D8%B1-%D9%86%D8%AE%D8%B3%D8%AA%DB%8C%D9%86-%D9%85%D8%AC%D9%88%D8%B2-%D8%B1%D8%B3%D9%85%DB%8C-%D8%B1%D9%88%D8%B3%D8%AA%D8%A7%D8%A8%D8%A7%D8%B2%D8%A7%D8%B1-%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA%D8%A7%D9%86-%D9%87%D9%85%D8%AF%D8%A7%D9%86" target="_blank">صدور نخستین مجوز رسمی روستابازار در استان همدان</a></div>
       <div class="meta">
         <span class="source">🇮🇷 ایسنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۳:۴۰:۰۰</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۴۰:۴۶</span>
       </div>
     </div>
     <div class="card">
-      <div class="title"><a href="https://www.isna.ir/news/1405101005917/%D8%B4%D8%B4%D8%AA%D9%85%D8%AF-%D8%A8%D8%A7-%D8%AA%DA%A9%DB%8C%D9%87-%D8%A8%D8%B1-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C-%D9%85%D8%B3%DB%8C%D8%B1-%D8%AA%D8%A8%D8%AF%DB%8C%D9%84-%D8%B4%D8%AF%D9%86-%D8%A8%D9%87-%D9%82%D8%B7%D8%A8-%DA%AF%D8%B1%D8%AF%D8%B4%DA%AF%D8%B1%DB%8C" target="_blank">ششتمد با تکیه بر اقتصاد فرهنگی، مسیر تبدیل شدن به قطب گردشگری را آغاز کرد</a></div>
+      <div class="title"><a href="https://www.isna.ir/news/1405101006058/%D8%A2%D8%AA%D8%B4-%D8%B3%D9%88%D8%B2%DB%8C-%DB%B7-%D9%86%D9%81%D8%AA%DA%A9%D8%B4-%D8%AF%D8%B1-%D8%B4%D8%B1%D9%82-%D8%AA%D9%86%DA%AF%D9%87-%D9%87%D8%B1%D9%85%D8%B2-%D8%A7%D8%B2-%D8%B3%D8%A7%D8%B9%D8%A7%D8%AA-%D9%BE%D8%A7%DB%8C%D8%A7%D9%86%DB%8C-%D8%B4%D8%A8-%DA%AF%D8%B0%D8%B4%D8%AA%D9%87-%D8%AA%D8%A7%DA%A9%D9%86%D9%88%D9%86-%D9%85%D8%A7%D9%85%D9%88%D8%B1%DB%8C%D8%AA" target="_blank">آتش سوزی ۷ نفتکش در شرق تنگه هرمز از ساعات پایانی شب گذشته تاکنون/ماموریت مین ها انجام شد</a></div>
       <div class="meta">
         <span class="source">🇮🇷 ایسنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۳:۳۲:۰۰</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۵:۵۲</span>
       </div>
     </div>
     <div class="card">
-      <div class="title"><a href="https://www.isna.ir/news/1405100905648/%DA%A9%D8%AF%D8%A7%D9%85-%DA%A9%D8%B4%D9%88%D8%B1-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B1-%DB%B2%DB%B0%DB%B2%DB%B7-%D8%A8%DB%8C%D8%B4%D8%AA%D8%B1%DB%8C%D9%86-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%82%DB%8C%D9%85%D8%AA-%D9%87%D8%A7-%D8%B1%D8%A7-%D8%AA%D8%AC%D8%B1%D8%A8%D9%87-%D9%85%DB%8C-%DA%A9%D9%86%D8%AF" target="_blank">کدام کشور اروپایی در ۲۰۲۷ بیشترین افزایش قیمت‌ها را تجربه می‌کند؟</a></div>
+      <div class="title"><a href="https://www.imna.ir/news/1032475/%D9%82%DB%8C%D9%85%D8%AA-%D9%86%DB%8C%D9%85-%D8%B3%DA%A9%D9%87-%D8%B1%D8%A8%D8%B9-%D8%B3%DA%A9%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%DB%B1%DB%B0-%D8%AF%DB%8C-%DB%B1%DB%B4%DB%B0%DB%B5-%D8%AD%D8%A8%D8%A7%D8%A8-%D8%B3%DA%A9%D9%87-%DA%AF%D8%B1%D9%85%DB%8C-%DA%86%D9%82%D8%AF%D8%B1-%D8%A7%D8%B3%D8%AA" target="_blank">قیمت نیم‌سکه، ربع‌سکه امروز ۱۰ دی ۱۴۰۵ + حباب سکه گرمی چقدر است؟</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 ایمنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۳:۱۰</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.isna.ir/news/1405101006055/%DB%B1%DB%B6-%D9%87%D8%B2%D8%A7%D8%B1-%D9%85%D8%B4%D8%AA%D8%B1%DA%A9-%D8%A8%DB%8C%D8%B4%D8%AA%D8%B1-%DB%B8-%D8%AF%D8%B1%D8%B5%D8%AF-%D9%85%D8%B5%D8%B1%D9%81-%DA%A9%D9%85%D8%AA%D8%B1-%DA%AF%D8%A7%D8%B2-%D8%A7%D8%B1%D8%AF%D8%A8%DB%8C%D9%84-%DA%86%DA%AF%D9%88%D9%86%D9%87-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA" target="_blank">۱۶ هزار مشترک بیشتر، ۸ درصد مصرف کمتر؛ گاز اردبیل چگونه مدیریت شد؟</a></div>
       <div class="meta">
         <span class="source">🇮🇷 ایسنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۳:۳۰:۰۰</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۱:۲۲</span>
       </div>
     </div>
     <div class="card">
-      <div class="title"><a href="https://www.irna.ir/news/86364193/%D8%A7%D8%B1%D8%B2%DB%8C%D8%A7%D8%A8%DB%8C-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%D8%A7%D8%AA%DB%8C-%D8%A2%D9%85%D8%B1%DB%8C%DA%A9%D8%A7-%D8%A8%D8%A7-%D9%88%D8%AC%D9%88%D8%AF-%D9%81%D8%B4%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D9%88%D8%A7%D8%B4%D9%86%DA%AF%D8%AA%D9%86-%D9%87%DB%8C%DA%86-%D9%86%D8%B4%D8%A7%D9%86%D9%87-%D8%A7%DB%8C" target="_blank">ارزیابی اطلاعاتی آمریکا: با وجود فشارهای واشنگتن، هیچ نشانه‌ای از فروپاشی کوبا وجود ندارد</a></div>
+      <div class="title"><a href="https://www.imna.ir/news/1032538/%DA%A9%D9%84%DB%8C%D8%A7%D8%AA-%D9%84%D8%A7%DB%8C%D8%AD%D9%87-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%DB%B1%DB%B4%DB%B0%DB%B6-%D8%AF%D8%B1-%DA%A9%D9%85%DB%8C%D8%B3%DB%8C%D9%88%D9%86-%D8%AA%D9%84%D9%81%DB%8C%D9%82-%D8%AA%D8%B5%D9%88%DB%8C%D8%A8-%D8%B4%D8%AF" target="_blank">کلیات لایحه بودجه ۱۴۰۶ در کمیسیون تلفیق تصویب شد</a></div>
       <div class="meta">
-        <span class="source">🇮🇷 ایرنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۱:۵۲:۳۱</span>
+        <span class="source">🇮🇷 ایمنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۲۹:۴۱</span>
       </div>
     </div>
     <div class="card">
-      <div class="title"><a href="https://www.irna.ir/news/86364092/%D9%85%D8%B5%D8%B1%D9%81-%DA%AF%D8%A7%D8%B2-%D8%AF%D8%B1-%DA%A9%D8%B1%D9%85%D8%A7%D9%86%D8%B4%D8%A7%D9%87-%DB%B4-%D8%AF%D8%B1%D8%B5%D8%AF-%DA%A9%D8%A7%D9%87%D8%B4-%DB%8C%D8%A7%D9%81%D8%AA" target="_blank">مصرف گاز در کرمانشاه ۴ درصد کاهش یافت</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 ایرنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۱:۰۸:۲۸</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2320935" target="_blank">بن‌بست ناپولی و دیبروینه؛ گمشو!</a></div>
+      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2321047" target="_blank">کلیات لایحه بودجه ۱۴۰۶ در تلفیق تصویب شد</a></div>
       <div class="meta">
         <span class="source">🇮🇷 خبرآنلاین</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۱:۰۰:۱۲</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۲۸:۲۱</span>
       </div>
     </div>
     <div class="card">
-      <div class="title"><a href="https://www.imna.ir/news/1032437/%D8%A2%D8%AA%D8%B4-%D8%B3%D9%88%D8%B2%DB%8C-%D8%B4%D8%B4%D9%85%DB%8C%D9%86-%D9%86%D9%81%D8%AA%DA%A9%D8%B4-%D9%85%D8%AA%D8%AE%D9%84%D9%81-%D8%AF%D8%B1-%D8%B4%D8%B1%D9%82-%D8%AA%D9%86%DA%AF%D9%87-%D9%87%D8%B1%D9%85%D8%B2" target="_blank">آتش‌سوزی ششمین نفتکش متخلف در شرق تنگه هرمز</a></div>
+      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2321044" target="_blank">عباسی: مدیریت منابع آب و توسعه سرمایه‌گذاری‌های اقتصادی، دو ضرورت مهم برای آینده شهرکرد است</a></div>
       <div class="meta">
-        <span class="source">🇮🇷 ایمنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۰:۵۵:۳۲</span>
+        <span class="source">🇮🇷 خبرآنلاین</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۱۵:۲۰</span>
       </div>
     </div>
     <div class="card">
-      <div class="title"><a href="https://www.imna.ir/news/1032426/%D9%BE%D8%AE%D8%B4-%D8%B2%D9%86%D8%AF%D9%87-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%84%DB%8C%D9%88%D8%B1%D9%BE%D9%88%D9%84-%D9%88-%D8%A7%D8%B3%D8%AA%D9%88%D9%86-%D9%88%DB%8C%D9%84%D8%A7-%D9%BE%D8%AE%D8%B4-%D8%A7%D8%B2-%D8%A2%D9%BE%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D8%B3%D9%BE%D8%B1%D8%AA" target="_blank">پخش زنده بازی لیورپول و استون ویلا + پخش از آپارات اسپرت</a></div>
+      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2321040" target="_blank">انفجار و آتش‌سوزی در تأسیسات نفتی تگزاس</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 خبرآنلاین</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۰۹:۰۶</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2321032" target="_blank">مهدی ترابی در مسیر بازگشت دوباره به پرسپولیس</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 خبرآنلاین</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۰۸:۱۸</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.imna.ir/news/1032529/%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1-%D9%88-%D8%A2%D8%AA%D8%B4-%D8%B3%D9%88%D8%B2%DB%8C-%D8%AF%D8%B1-%D8%AA%D8%A3%D8%B3%DB%8C%D8%B3%D8%A7%D8%AA-%D9%86%D9%81%D8%AA%DB%8C-%D8%AA%DA%AF%D8%B2%D8%A7%D8%B3-%D8%B5%D8%AF%D9%88%D8%B1-%D8%AF%D8%B3%D8%AA%D9%88%D8%B1-%D8%AA%D8%AE%D9%84%DB%8C%D9%87-%D9%85%D9%86%D8%A7%D8%B7%D9%82" target="_blank">انفجار و آتش‌سوزی در تأسیسات نفتی تگزاس/ صدور دستور تخلیه مناطق اطراف</a></div>
       <div class="meta">
         <span class="source">🇮🇷 ایمنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۰:۱۰:۰۰</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۰۲:۱۰</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.imna.ir/photo/1032524/%D8%A7%D8%B9%D8%AF%D8%A7%D8%AF-%D9%85%D9%87%D9%85-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%D8%A7%D8%B2-%D9%86%D9%81%D8%AA-%D8%AD%D9%82%D9%88%D9%82-%DB%8C%D8%A7%D8%B1%D8%A7%D9%86%D9%87" target="_blank">نگاهی به اعداد مهم بودجه ۱۴۰۶؛ از نفت تا حقوق و یارانه</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 ایمنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۶:۵۹:۰۰</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.imna.ir/news/1032507/%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF%D9%87%D8%A7%DB%8C-%D8%B1%D8%A7%DA%A9%D8%AF-%D8%B4%D9%87%D8%B1%DA%A9-%D9%87%D8%A7%DB%8C-%D8%B5%D9%86%D8%B9%D8%AA%DB%8C-%D8%AA%D8%B9%DB%8C%DB%8C%D9%86-%D8%AA%DA%A9%D9%84%DB%8C%D9%81-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF" target="_blank">قراردادهای راکد شهرک‌های صنعتی تعیین تکلیف می‌شود</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 ایمنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۶:۵۷:۰۲</span>
       </div>
     </div>
   </div>
-  <div class="category-section" data-category="علمی و فناوری">
-    <div class="category-title">🔬 علمی و فناوری <span style="font-size:13px;background:#fff;color:#b30000;padding:0 10px;border-radius:12px;margin-right:8px;">2</span></div>
+  <div class="category-section" data-category="سیاسی">
+    <div class="category-title">🏛 سیاسی <span style="font-size:13px;background:#fff;color:#b30000;padding:0 10px;border-radius:12px;margin-right:8px;">12</span></div>
     <div class="card">
-      <div class="title"><a href="https://www.mehrnews.com/news/7059388/%D8%A8%D8%B5%DB%8C%D8%B1%D8%AA-%D8%B3%D9%BE%D8%B1-%D8%B9%D9%84%D9%85%D8%A7-%D8%AF%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%AA%D8%B2%D9%88%DB%8C%D8%B1-%D8%AF%D8%B4%D9%85%D9%86%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA" target="_blank">بصیرت، سپر علما در مقابل تزویر دشمنان است</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 مهر</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۳:۰۷:۰۵</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.isna.ir/news/1405100905604/%D8%A8%D8%B1%D9%82-%D8%B1%D9%88%D8%B3%D8%AA%D8%A7%D9%87%D8%A7-%D8%A8%D9%87-%DA%A9%D9%85%DA%A9-%D8%A7%DB%8C%D9%86%D8%AA%D8%B1%D9%86%D8%AA-%D9%85%DB%8C-%D8%A2%DB%8C%D8%AF" target="_blank">برق روستاها به کمک اینترنت می‌آید</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 ایسنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۳:۰۰:۰۰</span>
-      </div>
-    </div>
-  </div>
-  <div class="category-section" data-category="اجتماعی">
-    <div class="category-title">👥 اجتماعی <span style="font-size:13px;background:#fff;color:#b30000;padding:0 10px;border-radius:12px;margin-right:8px;">5</span></div>
-    <div class="card">
-      <div class="title"><a href="https://www.isna.ir/news/1405100905215/%D9%82%D8%AF%D8%B1%D8%AA-%D8%AE%D8%B1%DB%8C%D8%AF-%DA%A9%D8%A7%D8%B1%DA%AF%D8%B1%D8%A7%D9%86-%D8%A7%D8%B1%D9%88%D9%BE%D8%A7%DB%8C%DB%8C-%D8%AF%D8%B1-%DB%B2%DB%B0%DB%B2%DB%B7-%DA%86%D9%82%D8%AF%D8%B1-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%D9%85%DB%8C-%DB%8C%D8%A7%D8%A8%D8%AF" target="_blank">قدرت خرید کارگران اروپایی در ۲۰۲۷ چقدر افزایش می‌یابد؟</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 ایسنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۲:۳۰:۰۰</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2320977" target="_blank">زلزله بامدادی ۴.۴ ریشتری در یزد</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 خبرآنلاین</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۲:۰۷:۳۶</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.irna.ir/news/86364184/%D9%86%D8%AA%D8%A7%D9%86%DB%8C%D8%A7%D9%87%D9%88-%D9%88-%D9%86%DA%98%D8%A7%D8%AF%D9%BE%D8%B1%D8%B3%D8%AA%DB%8C-%D8%A2%D8%B4%DA%A9%D8%A7%D8%B1-%D8%A7%D8%B2-%DA%A9%D9%86%D8%B3%D8%AA-%D8%AA%D8%A7-%D8%AE%DB%8C%D8%A7%D8%A8%D8%A7%D9%86-%D9%87%D8%A7%DB%8C-%D8%AA%D9%84-%D8%A2%D9%88%DB%8C%D9%88" target="_blank">«نتانیاهو» و «نژادپرستی آشکار»؛ از «کنست» تا «خیابان‌های تل‌آویو»</a></div>
+      <div class="title"><a href="https://www.irna.ir/news/86364353/%D9%85%D8%B3%DB%8C%D8%B1-%D8%AD%D9%85%D8%A7%DB%8C%D8%AA-%D9%82%D8%A7%D9%86%D9%88%D9%86%DB%8C-%D8%A7%D8%B2-%D8%AA%D9%88%D9%84%DB%8C%D8%AF%DA%A9%D9%86%D9%86%D8%AF%DA%AF%D8%A7%D9%86-%D8%AF%D8%A7%D9%86%D8%B4-%D8%A8%D9%86%DB%8C%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D8%AE%D8%B1%DB%8C%D8%AF%D9%87%D8%A7%DB%8C" target="_blank">مسیر حمایت قانونی از تولیدکنندگان دانش‌بنیان در برابر خریدهای خارجی</a></div>
       <div class="meta">
         <span class="source">🇮🇷 ایرنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۲:۰۱:۲۳</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۴۰:۱۶</span>
       </div>
     </div>
     <div class="card">
-      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2320975" target="_blank">ادعای تاکر کارلسون: آمریکا بار دیگر در آستانه انجام موج جدیدی از حملات علیه ایران قرار دارد</a></div>
-      <div class="meta">
-        <span class="source">🇮🇷 خبرآنلاین</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۱:۵۳:۲۵</span>
-      </div>
-    </div>
-    <div class="card">
-      <div class="title"><a href="https://www.imna.ir/news/1032429/%DA%A9%D8%A7%D9%87%D8%B4-%DB%B4-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%D8%A7%D8%B2%D8%AF%D9%88%D8%A7%D8%AC-%D9%88-%D8%A7%D9%81%D8%B2%D8%A7%DB%8C%D8%B4-%DB%B4-%DB%B5-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%D8%B7%D9%84%D8%A7%D9%82-%D8%AF%D8%B1-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C" target="_blank">کاهش ۴ درصدی ازدواج و افزایش ۴.۵ درصدی طلاق در خراسان رضوی</a></div>
+      <div class="title"><a href="https://www.imna.ir/news/1032540/%D8%A8%D8%B1%D8%B1%D8%B3%DB%8C-%DA%A9%D9%84%DB%8C%D8%A7%D8%AA-%D9%84%D8%A7%DB%8C%D8%AD%D9%87-%D8%A8%D9%88%D8%AF%D8%AC%D9%87-%DB%B1%DB%B4%DB%B0%DB%B6-%D8%AF%D8%B1-%D9%85%D8%AC%D9%84%D8%B3-%D8%A8%D9%87-%D8%B5%D9%88%D8%B1%D8%AA-%D8%B3%D9%87-%D8%B4%DB%8C%D9%81%D8%AA-%D8%A7%D9%86%D8%AC%D8%A7%D9%85-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF" target="_blank">بررسی کلیات لایحه بودجه ۱۴۰۶ در مجلس به‌صورت سه‌شیفت انجام می‌شود</a></div>
       <div class="meta">
         <span class="source">🇮🇷 ایمنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۰:۲۹:۴۰</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۹:۰۹</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.isna.ir/news/1405101006059/%D9%85%D8%AD%D8%A8%DB%8C-%D9%86%D8%AC%D9%85-%D8%A2%D8%A8%D8%A7%D8%AF%DB%8C-%D8%AC%D8%B0%D8%A8-%DA%AF%D8%B1%D8%AF%D8%B4%DA%AF%D8%B1%D8%A7%D9%86-%D8%AE%D8%A7%D8%B1%D8%AC%DB%8C-%D8%A8%D9%87-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B1%D8%B6%D9%88%DB%8C-%D9%86%DB%8C%D8%A7%D8%B2%D9%85%D9%86%D8%AF-%D9%88%D8%B1%D9%88%D8%AF" target="_blank">محبی نجم‌آبادی: جذب گردشگران خارجی به خراسان رضوی نیازمند ورود شرکت‌های تخصصی گردشگری است</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 ایسنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۷:۵۱</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.irna.ir/photo/86364393/%D8%A7%D8%AF%D8%A7%DB%8C-%D8%A7%D8%AC%D8%AA%D8%B1%D8%A7%D9%85-%D9%88%D8%B2%DB%8C%D8%B1-%D8%A7%D9%85%D9%88%D8%B1-%D8%AE%D8%A7%D8%B1%D8%AC%D9%87-%D8%A8%D9%87-%D8%B4%D9%87%D8%AF%D8%A7%DB%8C-%D9%85%D8%AF%D8%B1%D8%B3%D9%87-%D8%B4%D8%AC%D8%B1%D9%87-%D8%B7%DB%8C%D8%A8%D9%87-%D9%85%DB%8C%D9%86%D8%A7%D8%A8" target="_blank">ادای احترام وزیر امور خارجه به شهدای مدرسه شجره طیبه میناب</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 ایرنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۴:۱۹</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2320967" target="_blank">عملیات تعمیر ایستگاه فضایی بین‌المللی</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 خبرآنلاین</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۰:۰۰</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2321039" target="_blank">پزشکیان وارد گیلان شد؛ آغاز سفر یک‌روزه رئیس‌جمهور برای بررسی مطالبات مردم استان</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 خبرآنلاین</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۲۹:۳۸</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.isna.ir/news/1405101006054/%D9%85%D8%B9%D8%A7%D9%88%D9%86-%D9%88%D8%B2%DB%8C%D8%B1-%D8%B5%D9%85%D8%AA-%D9%87%D9%88%D8%B4%D9%85%D9%86%D8%AF%D8%B3%D8%A7%D8%B2%DB%8C-%DA%A9%D9%84%DB%8C%D8%AF-%DA%A9%D8%A7%D9%87%D8%B4-%D9%87%D8%B2%DB%8C%D9%86%D9%87-%D9%87%D8%A7-%D9%88-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D8%AF%D8%B1-%D8%B5%D9%86%D8%B9%D8%AA" target="_blank">معاون وزیر صمت: هوشمندسازی، کلید کاهش هزینه‌ها و رقابت در صنعت است</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 ایسنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۲۹:۲۲</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.isna.ir/news/1405101006051/%D8%AA%D8%AC%D9%85%D8%B9-%D9%85%D8%B9%D8%AA%D8%B1%D8%B6%D8%A7%D9%86-%D9%84%D8%A8%D9%86%D8%A7%D9%86%DB%8C-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%B3%D8%A7%D8%AE%D8%AA%D9%85%D8%A7%D9%86-%D8%A8%D8%A7%D9%86%DA%A9-%D9%85%D8%B1%DA%A9%D8%B2%DB%8C-%D8%AF%D8%B1-%D8%A8%DB%8C%D8%B1%D9%88%D8%AA" target="_blank">تجمع معترضان لبنانی مقابل ساختمان بانک مرکزی در بیروت</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 ایسنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۲۳:۵۹</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.imna.ir/news/1032534/%D8%AD%D8%B6%D9%88%D8%B1-%D9%88%D8%B2%DB%8C%D8%B1-%D9%85%DB%8C%D8%B1%D8%A7%D8%AB-%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C-%D8%AF%D8%B1-%DA%AF%D9%84%D8%B2%D8%A7%D8%B1-%D8%B4%D9%87%D8%AF%D8%A7%DB%8C-%D9%85%DB%8C%D9%86%D8%A7%D8%A8" target="_blank">حضور وزیر میراث فرهنگی در گلزار شهدای میناب</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 ایمنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۲۰:۰۳</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.isna.ir/news/1405101006048/%D8%AD%D8%B6%D9%88%D8%B1-%D9%88%D8%B2%D8%B1%D8%A7%DB%8C-%D8%AF%D9%88%D9%84%D8%AA-%DA%86%D9%87%D8%A7%D8%B1%D8%AF%D9%87%D9%85-%D8%AF%D8%B1-%D9%85%D8%AD%D9%84-%D8%AC%D9%86%D8%A7%DB%8C%D8%AA-%D8%AD%D9%85%D9%84%D9%87-%D8%A8%D9%87-%D9%85%D8%AF%D8%B1%D8%B3%D9%87-%D8%B4%D8%AC%D8%B1%D9%87-%D8%B7%DB%8C%D8%A8%D9%87" target="_blank">حضور وزرای دولت چهاردهم در محل جنایت حمله به مدرسه شجره طیبه میناب</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 ایسنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۱۹:۲۳</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2319556" target="_blank">قانون داوری زیر ذره‌بین ؛ قسمت سوم: سه نکته دیگر، سه ابهام یا نقد</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 خبرآنلاین</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۱۰:۰۴</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.imna.ir/news/1032525/%D8%AA%D8%B3%D9%87%DB%8C%D9%84%D8%A7%D8%AA-%D9%85%D8%B5%D9%88%D8%A8-%D8%B3%D9%81%D8%B1-%D8%B1%D8%A6%DB%8C%D8%B3-%D8%AC%D9%85%D9%87%D9%88%D8%B1-%D8%A8%D9%87-%D8%AE%D8%B1%D8%A7%D8%B3%D8%A7%D9%86-%D8%B4%D9%85%D8%A7%D9%84%DB%8C-%D8%AF%D8%B1-%D8%AD%D9%88%D8%B2%D9%87-%DA%AF%D8%B1%D8%AF%D8%B4%DA%AF%D8%B1%DB%8C-%DA%A9%D8%A7%D9%85%D9%84" target="_blank">تسهیلات مصوب سفر رئیس‌جمهور به خراسان شمالی در حوزه گردشگری کامل محقق نشده است</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 ایمنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۰۵:۳۳</span>
       </div>
     </div>
   </div>
   <div class="category-section" data-category="فرهنگی و هنری">
-    <div class="category-title">🎭 فرهنگی و هنری <span style="font-size:13px;background:#fff;color:#b30000;padding:0 10px;border-radius:12px;margin-right:8px;">1</span></div>
+    <div class="category-title">🎭 فرهنگی و هنری <span style="font-size:13px;background:#fff;color:#b30000;padding:0 10px;border-radius:12px;margin-right:8px;">4</span></div>
     <div class="card">
-      <div class="title"><a href="https://www.irna.ir/news/86364186/%D9%81%DB%8C%D9%84%D9%85-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D9%BE%D8%B1%D8%B4%D9%88%D8%B1-%D8%B4%DB%8C%D8%B1%D8%A7%D8%B2%DB%8C-%D9%87%D8%A7-%D8%AF%D8%B1-%D8%B3%DB%8C%D8%B5%D8%AF-%D9%88-%D9%BE%D9%86%D8%AC%D9%85%DB%8C%D9%86-%D8%B4%D8%A8-%D8%AD%D8%B6%D9%88%D8%B1-%D9%85%D8%B1%D8%AF%D9%85%DB%8C" target="_blank">فیلم | اجتماع پرشور شیرازی‌ها در سیصد و پنجمین شب حضور مردمی و بزرگداشت نهم دی</a></div>
+      <div class="title"><a href="https://www.mehrnews.com/news/7059511/%D8%B1%D9%88%D8%AF%D8%A8%D8%A7%D8%B1%D8%A7%D9%86%DB%8C-%D8%A7%D9%82%D8%A7%D9%85%D9%87-%D9%86%D9%85%D8%A7%D8%B2-%D9%86%DB%8C%D8%A7%D8%B2%D9%85%D9%86%D8%AF-%D8%A8%D8%B3%D8%AA%D8%B1%D8%B3%D8%A7%D8%B2%DB%8C-%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C-%D9%88-%D8%B2%DB%8C%D8%B1%D8%B3%D8%A7%D8%AE%D8%AA%DB%8C-%D8%A7%D8%B3%D8%AA" target="_blank">رودبارانی: اقامه نماز نیازمند بسترسازی فرهنگی و زیرساختی است</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 مهر</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۸:۴۰</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.irna.ir/news/86364374/%D9%85%D8%A7%D9%85%D9%88%D8%B1%DB%8C%D8%AA-%D8%A7%D8%B5%D9%84%DB%8C-%D9%81%D8%B9%D8%A7%D9%84%D8%A7%D9%86-%D9%81%D8%B1%D9%87%D9%86%DA%AF%DB%8C-%D8%A8%D9%87-%D9%85%DB%8C%D8%AF%D8%A7%D9%86-%D8%A2%D9%88%D8%B1%D8%AF%D9%86-%D9%85%D8%B1%D8%AF%D9%85-%D8%AF%D8%B1-%D9%87%D9%85%D9%87-%D8%B9%D8%B1%D8%B5%D9%87-%D9%87%D8%A7" target="_blank">ماموریت اصلی فعالان فرهنگی، به میدان آوردن مردم در همه عرصه‌ها است</a></div>
       <div class="meta">
         <span class="source">🇮🇷 ایرنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۱:۲۵:۵۷</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۱:۰۶</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2320826" target="_blank">مستند «کریستین» در موزه سینما نمایش داده می‌شود</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 خبرآنلاین</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۰:۱۰</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.imna.ir/news/1032501/%D8%A7%D9%81%D8%B4%DB%8C%D9%86-%D8%B9%D9%84%D8%A7-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AA%D9%88%D9%84%D8%AF-%D9%85%D8%A7%DA%A9%D8%A7%D9%86-%D9%86%D8%B5%DB%8C%D8%B1%DB%8C-%D8%B4%D8%B9%D8%B1-%D8%B3%D8%B1%D9%88%D8%AF-%D8%AA%D9%85%D8%A7%D9%85-%D9%88%D8%B7%D9%86-%D8%B9%D8%B7%D8%B1-%D9%85%D8%A7%DA%A9%D8%A7%D9%86" target="_blank">افشین‌ علا برای تولد ماکان نصیری شعر سرود؛ «تمام وطن، عطر ماکان گرفت»</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 ایمنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۶:۵۰:۰۶</span>
+      </div>
+    </div>
+  </div>
+  <div class="category-section" data-category="اجتماعی">
+    <div class="category-title">👥 اجتماعی <span style="font-size:13px;background:#fff;color:#b30000;padding:0 10px;border-radius:12px;margin-right:8px;">8</span></div>
+    <div class="card">
+      <div class="title"><a href="https://www.irna.ir/news/86364072/%DA%AF%D8%B1%D9%87-%DA%AF%D8%B4%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B2-%D8%AA%D8%B1%D8%A7%D9%81%DB%8C%DA%A9-%D8%A8%D8%A7-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D9%BE%DB%8C%D9%88%D9%86%D8%AF-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D9%88-%D8%B5%D9%86%D8%B9%D8%AA-%D8%A8%D8%B1%D8%A7%DB%8C" target="_blank">گره‌گشایی از ترافیک با هوش مصنوعی؛ پیوند دانشگاه و صنعت برای نجات خیابان‌ها</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 ایرنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۸:۰۳</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.irna.ir/news/86364383/%D9%BE%DB%8C%D8%B4%D8%B1%D9%81%D8%AA-%D9%81%DB%8C%D8%B2%DB%8C%DA%A9%DB%8C-%DB%B8%DB%B5-%D8%AF%D8%B1%D8%B5%D8%AF%DB%8C-%D8%A8%DB%8C%D9%85%D8%A7%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D8%B4%D9%87%D8%B1%D8%B3%D8%AA%D8%A7%D9%86-%D9%84%D9%86%D8%AF%D9%87" target="_blank">پیشرفت فیزیکی ۸۵ درصدی  بیمارستان شهرستان لنده</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 ایرنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۶:۴۷</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.mehrnews.com/news/7059508/%D8%B3%D8%B1%D8%A7%D8%AC-%D8%B1%D8%B4%D8%AF-%DA%A9%D8%B4%D9%88%D8%B1-%D9%85%D8%B1%D9%87%D9%88%D9%86-%D9%81%D8%AF%D8%A7%DA%A9%D8%A7%D8%B1%DB%8C-%D8%B4%D9%87%D8%AF%D8%A7-%D9%88-%D8%AC%D8%A7%D9%86%D8%A8%D8%A7%D8%B2%D8%A7%D9%86-%D8%A7%D8%B3%D8%AA" target="_blank">سراج: رشد کشور مرهون فداکاری شهدا و جانبازان است</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 مهر</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۲:۲۵</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.isna.ir/news/1405101006053/%DB%B7%DB%B2%DB%B0-%D9%88%D8%A7%D8%AD%D8%AF-%D9%85%D8%B3%DA%A9%D9%88%D9%86%DB%8C-%DA%A9%D8%A7%D8%B1%DA%A9%D9%86%D8%A7%D9%86-%D8%A7%D8%B1%D8%AA%D8%B4-%D8%AF%D8%B1-%D8%A8%DB%8C%D8%B1%D8%AC%D9%86%D8%AF-%D8%A8%D9%87-%D8%A8%D9%87%D8%B1%D9%87-%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D8%B1%D8%B3%DB%8C%D8%AF" target="_blank">۷۲۰ واحد مسکونی کارکنان ارتش در بیرجند به بهره‌برداری رسید</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 ایسنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۲۵:۵۶</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2321033" target="_blank">سرنوشت وام ازدواج در سال آینده/ مبلغ وام برای زوجین ۶۰۰ میلیون تومان خواهد بود</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 خبرآنلاین</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۲۴:۴۹</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2320966" target="_blank">نجات مرد ۸۰ ساله مبتلا به آلزایمر با پهپاد حرارتی</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 خبرآنلاین</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۱۵:۱۵</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2321042" target="_blank">پزشکیان وارد استان گیلان شد</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 خبرآنلاین</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۱۱:۱۱</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.imna.ir/news/1032502/%D9%85%D8%B4%DA%A9%D9%84%D8%A7%D8%AA-%DB%B7%DB%B5-%DA%A9%D8%A7%D8%B1%DA%AF%D8%A7%D9%87-%D9%BE%D8%AE%D8%AA-%D9%86%D8%A7%D9%86-%D8%AE%D8%A7%D9%86%DA%AF%DB%8C-%D8%B9%D8%B4%D8%A7%DB%8C%D8%B1-%D9%BE%DB%8C%DA%AF%DB%8C%D8%B1%DB%8C-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF" target="_blank">مشکلات ۷۵ کارگاه پخت نان خانگی عشایر کهگیلویه و بویراحمد پیگیری می‌شود</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 ایمنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۶:۵۰:۲۶</span>
       </div>
     </div>
   </div>
   <div class="category-section" data-category="ورزشی">
-    <div class="category-title">⚽ ورزشی <span style="font-size:13px;background:#fff;color:#b30000;padding:0 10px;border-radius:12px;margin-right:8px;">3</span></div>
+    <div class="category-title">⚽ ورزشی <span style="font-size:13px;background:#fff;color:#b30000;padding:0 10px;border-radius:12px;margin-right:8px;">4</span></div>
     <div class="card">
-      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2320946" target="_blank">پزشکیان: هروقت وضع مردم خوب شود فرصت پیدا می‌کنم ورزش کنم</a></div>
+      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2321037" target="_blank">بازگشت پدیده کشتی به تشک بعد از عمل آنژیوگرافی؛ هدایتی: مشکلم برطرف شد</a></div>
       <div class="meta">
         <span class="source">🇮🇷 خبرآنلاین</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۱:۰۰:۰۰</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۳۰:۰۶</span>
       </div>
     </div>
     <div class="card">
-      <div class="title"><a href="https://www.khabaronline.ir/tiny/news-2320927" target="_blank">زمان گل شماره هزار رونالدو</a></div>
+      <div class="title"><a href="https://www.isna.ir/news/1405101006050/%D8%B3%DB%8C%D8%AF%D8%B5%D8%A7%D9%84%D8%AD%DB%8C-%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86-%D8%AF%D8%B1-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%87%D8%A7%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-%D8%A8%D9%87-%D8%A2%D8%B1%D8%A7%D9%85%D8%B4-%D9%86%DB%8C%D8%A7%D8%B2-%D8%AF%D8%A7%D8%B1%D8%AF" target="_blank">سیدصالحی: سپاهان در بازی‌های بزرگ به آرامش نیاز دارد</a></div>
       <div class="meta">
-        <span class="source">🇮🇷 خبرآنلاین</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۰:۳۵:۰۴</span>
+        <span class="source">🇮🇷 ایسنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۲۳:۴۰</span>
       </div>
     </div>
     <div class="card">
-      <div class="title"><a href="https://www.imna.ir/news/1032434/%D9%85%D9%84%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D8%B2-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D9%88-%D9%85%D8%B1%D8%B2%D9%87%D8%A7%DB%8C-%D8%AE%D9%88%D8%AF-%D9%87%D8%B1%DA%AF%D8%B2-%D8%B9%D9%82%D8%A8-%D9%86%D8%B4%DB%8C%D9%86%DB%8C-%D9%86%D9%85%DB%8C-%DA%A9%D9%86%D8%AF" target="_blank">ملت ایران در دفاع از استقلال و مرزهای خود هرگز عقب‌نشینی نمی‌کند</a></div>
+      <div class="title"><a href="https://www.imna.ir/news/1032531/%D9%BE%D8%AF%DB%8C%D8%AF%D9%87-%DA%A9%D8%B4%D8%AA%DB%8C-%D9%81%D8%B1%D9%86%DA%AF%DB%8C-%D8%AC%D9%87%D8%A7%D9%86-%D9%BE%D8%B3-%D8%A7%D8%B2-%D8%B9%D9%85%D9%84-%D8%A2%D9%86%DA%98%DB%8C%D9%88%DA%AF%D8%B1%D8%A7%D9%81%DB%8C-%D8%A8%D9%87-%D8%AA%D8%B4%DA%A9-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%A8%D8%A7%D8%B2%DA%AF%D8%B4%D8%AA" target="_blank">پدیده کشتی فرنگی جهان پس از عمل آنژیوگرافی به تشک کشتی بازگشت</a></div>
       <div class="meta">
         <span class="source">🇮🇷 ایمنا</span>
-        <span class="date">🕐 ۱۴۰۵/۱۰/۹, ۲۰:۳۰:۳۴</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۰۵:۲۷</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="title"><a href="https://www.imna.ir/photo/1032530/%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D8%AA-%DA%A9%D8%B4%D8%AA%DB%8C-%D8%A2%D8%B2%D8%A7%D8%AF-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%DA%A9%D8%B4%D9%88%D8%B1-%D8%AF%D8%B1-%D8%B3%D9%86%D9%86%D8%AF%D8%AC" target="_blank">مسابقات کشتی آزاد قهرمانی کشور در سنندج</a></div>
+      <div class="meta">
+        <span class="source">🇮🇷 ایمنا</span>
+        <span class="date">🕐 ۱۴۰۵/۱۰/۱۰, ۷:۰۵:۰۷</span>
       </div>
     </div>
   </div>
 </div>
 
 <div class="footer">
-🔄 آخرین بروزرسانی: ۱۴۰۵/۱۰/۱۰, ۰:۳۵:۱۹<br>
+🔄 آخرین بروزرسانی: ۱۴۰۵/۱۰/۱۰, ۷:۴۳:۵۳<br>
 ⚠️ منابع ناموفق: تسنیم، فارس، ایلنا، بی‌بی‌سی فارسی، دویچه‌وله فارسی، رادیو فردا
 </div>
 </div>
